@@ -1,0 +1,26 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\Davey\Documents\GitHub\huebris\Driver Test.net
+Start Time: Mon Nov 23 19:12:03 2026
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+Model "nmos_td_proxy": Oxide thickness thinner than recommended for a level 3 MOSFET.
+Model "pmos_td_proxy": Oxide thickness thinner than recommended for a level 3 MOSFET.
+Instance "x_currentdrive:M1": Length shorter than recommended for a level 3 MOSFET.
+Instance "x_currentdrive:M2": Length shorter than recommended for a level 3 MOSFET.
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+Total elapsed time: 5.757 seconds.
+Total iterations: 2595309
+
+Files loaded:
+C:\Users\Davey\Documents\GitHub\huebris\Driver Test.net
+C:\Users\Davey\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\Davey\Documents\GitHub\huebris\SI2302.lib
+C:\Users\Davey\Documents\GitHub\huebris\AO3400A.lib
+C:\Users\Davey\AppData\Local\LTspice\lib\sub\UniversalOpAmp2.lib
+

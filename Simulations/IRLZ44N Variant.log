@@ -1,0 +1,20 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\Davey\Documents\GitHub\ballwall\IRLZ44N Variant.net
+Start Time: Thu Nov 12 15:45:48 2026
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+Total elapsed time: 1.554 seconds.
+Total iterations: 256327
+
+Files loaded:
+C:\Users\Davey\Documents\GitHub\ballwall\IRLZ44N Variant.net
+C:\Users\Davey\Documents\GitHub\ballwall\IRLZ44N.spi
+C:\Users\Davey\AppData\Local\LTspice\lib\sub\UniversalOpAmp2.lib
+

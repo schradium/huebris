@@ -1,0 +1,36 @@
+* SI2302_TD_C49023484_PROXY
+* JLCPCB C49023484, TDSEMIC SI2302-TD, SOT-23
+*
+* This is an adapted Vishay Si2302CDS model used as a proxy because
+* TDSEMIC does not publish an exact downloadable SPICE model for SI2302-TD.
+* It is NOT an official TDSEMIC model. The TDSEMIC listing specifies
+* 75mR max at VGS=2.5V; this proxy is based on a different manufacturer's
+* Si2302-family device and must be checked against bench measurements.
+* External SPICE node order: D G S
+*
+.SUBCKT SI2302_TD_C49023484_PROXY D G S
+M1  3 GX S S NMOS_TD_PROXY W=273327u L=0.250u
+M2  S GX S D PMOS_TD_PROXY W=273327u L=0.235u
+RG  G GX 4
+R1  D 3 RTEMP_TD_PROXY 18E-3
+CGS GX S 201E-12
+DBD S D DBD_TD_PROXY
+
+.MODEL NMOS_TD_PROXY NMOS (LEVEL=3 TOX=1.7E-8
++ RS=18E-3 RD=0 NSUB=2.45E17
++ KP=2.8E-5 UO=650
++ VMAX=0 XJ=5E-7 KAPPA=3E-2
++ ETA=1E-4 TPG=1 IS=0 LD=0
++ CGSO=0 CGDO=0 CGBO=0
++ NFS=0.8E12 DELTA=0.1)
+
+.MODEL PMOS_TD_PROXY PMOS (LEVEL=3 TOX=1.7E-8
++ NSUB=2E17 IS=0 TPG=-1)
+
+.MODEL DBD_TD_PROXY D (CJO=60E-12 VJ=0.38 M=0.26
++ FC=0.5 TT=4.71E-8 T_MEASURED=25 BV=21
++ RS=4.856E-02 N=1.214 IS=5.289E-09 IKF=1000
++ EG=5.600E-01 XTI=8.258 TRS1=2.944E-12)
+
+.MODEL RTEMP_TD_PROXY RES (TC1=8E-3 TC2=5.5E-6)
+.ENDS SI2302_TD_C49023484_PROXY

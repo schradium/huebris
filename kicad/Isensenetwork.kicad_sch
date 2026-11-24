@@ -1,0 +1,1558 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "109dfd76-f596-4d8f-84bd-b38945c0d091")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Jumper:SolderJumper_2_Bridged"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_2_Bridged"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Solder Jumper, 2-pole, closed/bridged"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Bridged*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Bridged_0_1"
+				(rectangle
+					(start -0.508 0.508)
+					(end 0.508 -0.508)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016) (xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Bridged_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Jumper:SolderJumper_2_Open"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_2_Open"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Solder Jumper, 2-pole, open"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Open*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_0_1"
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016) (xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "lcsc_imported:1Ω_(1R00)_±1%"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "1Ω (1R00) ±1%"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "lcsc_footprints:C17928_R1206"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010145_UNI-ROYAL-Uniroyal-Elec-1206W4F100KT5E_C17928.pdf"
+				(at -2.286 0.127 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "1Ω (1R00) ±1%"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C17928"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL(厚声)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "1Ω_(1R00)_±1%_1_1"
+				(rectangle
+					(start -2.54 1.016)
+					(end 2.54 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 130.81 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1e5a1b0a-cedc-4289-a939-18361524edfb")
+	)
+	(junction
+		(at 83.82 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2c12e50d-ab76-4c8b-a80e-ce7d410cb260")
+	)
+	(junction
+		(at 83.82 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6ca39376-1c8e-45b7-8ffd-bf3b9daa96c5")
+	)
+	(junction
+		(at 130.81 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ea3083eb-4d10-4ed5-8b55-d5864f03605d")
+	)
+	(wire
+		(pts
+			(xy 102.87 67.31) (xy 115.57 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0061e8a0-69f0-47a2-933b-c50b5815727f")
+	)
+	(wire
+		(pts
+			(xy 83.82 78.74) (xy 83.82 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1104062e-eeef-425d-a5b1-337adae69d7a")
+	)
+	(wire
+		(pts
+			(xy 130.81 78.74) (xy 130.81 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39c02f06-c353-4e4c-8d6a-11c80d671773")
+	)
+	(wire
+		(pts
+			(xy 125.73 54.61) (xy 130.81 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f152aa9-725e-40ee-8a46-d9cae8562b48")
+	)
+	(wire
+		(pts
+			(xy 125.73 78.74) (xy 130.81 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b343fde-99ce-40fb-90b3-8d5cb9ea070d")
+	)
+	(wire
+		(pts
+			(xy 83.82 54.61) (xy 83.82 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50775114-92c2-4c21-a18e-c6a33391ee32")
+	)
+	(wire
+		(pts
+			(xy 92.71 78.74) (xy 83.82 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55a04407-f87f-42cc-a06e-ef4df0f39e01")
+	)
+	(wire
+		(pts
+			(xy 102.87 90.17) (xy 115.57 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bf1b021-1fd4-4cac-afc9-7a1e40b016b6")
+	)
+	(wire
+		(pts
+			(xy 130.81 54.61) (xy 130.81 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72b319ef-eca3-4371-a029-dc957469dbf8")
+	)
+	(wire
+		(pts
+			(xy 125.73 90.17) (xy 130.81 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75455093-0c15-4b3f-81c5-14178ba8e4f2")
+	)
+	(wire
+		(pts
+			(xy 102.87 78.74) (xy 115.57 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7528ac0-0ab5-4840-9c1b-ff859ebd9678")
+	)
+	(wire
+		(pts
+			(xy 92.71 90.17) (xy 83.82 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae2b2bed-3334-44c2-bc1a-c007cb3a784d")
+	)
+	(wire
+		(pts
+			(xy 130.81 67.31) (xy 125.73 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c09358e6-09b8-41e1-9b15-a51411d0ce47")
+	)
+	(wire
+		(pts
+			(xy 130.81 90.17) (xy 130.81 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d61fbd02-8310-44c7-874b-697d4a2b08cb")
+	)
+	(wire
+		(pts
+			(xy 83.82 67.31) (xy 92.71 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb266e53-b52f-4fec-b3af-734c900ab3eb")
+	)
+	(wire
+		(pts
+			(xy 102.87 54.61) (xy 115.57 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb6581bf-a9d5-40ea-98ea-64ed9dc8bd18")
+	)
+	(wire
+		(pts
+			(xy 92.71 54.61) (xy 83.82 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0e60ebe-237b-48ba-90a3-27df5ab4a93b")
+	)
+	(wire
+		(pts
+			(xy 83.82 90.17) (xy 83.82 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe0170a5-212a-435f-9210-ba3705b4b99d")
+	)
+	(hierarchical_label "O"
+		(shape output)
+		(at 130.81 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b9e8d194-4614-41f3-b79f-06d3ef1f9e6e")
+	)
+	(hierarchical_label "I"
+		(shape input)
+		(at 83.82 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ff68bb6e-0597-4d4b-a147-4010d12ed103")
+	)
+	(symbol
+		(lib_id "lcsc_imported:1Ω_(1R00)_±1%")
+		(at 120.65 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "01b16170-31a4-4af4-a838-5651d62d03ed")
+		(property "Reference" "R3"
+			(at 120.65 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1Ω (1R00) ±1%"
+			(at 120.65 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C17928_R1206"
+			(at 120.65 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010145_UNI-ROYAL-Uniroyal-Elec-1206W4F100KT5E_C17928.pdf"
+			(at 118.364 78.613 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1Ω (1R00) ±1%"
+			(at 120.65 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17928"
+			(at 120.65 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(厚声)"
+			(at 120.65 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "500d7f42-46f9-44bc-83f1-f9ea103ec4ad")
+		)
+		(pin "1"
+			(uuid "d308b1ab-307a-4e2e-9d54-2085a7c3b85c")
+		)
+		(instances
+			(project "huebris"
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/07b3b583-1f43-40ac-b612-ffbba9b2f0b7"
+					(reference "R15")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/4cc92af7-4b5d-472e-a9f5-88fb007a7411"
+					(reference "R7")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/5ed115c3-9485-4679-b16c-ce93ac8d4e92"
+					(reference "R11")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/ebda8d37-c849-46f2-bad1-5b37d6d86210"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:1Ω_(1R00)_±1%")
+		(at 120.65 67.31 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "10f79f73-ed88-4570-8b0d-f8d0e9a550f5")
+		(property "Reference" "R2"
+			(at 120.65 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1Ω (1R00) ±1%"
+			(at 120.65 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C17928_R1206"
+			(at 120.65 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010145_UNI-ROYAL-Uniroyal-Elec-1206W4F100KT5E_C17928.pdf"
+			(at 118.364 67.183 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1Ω (1R00) ±1%"
+			(at 120.65 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17928"
+			(at 120.65 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(厚声)"
+			(at 120.65 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "915bf6ed-1dee-42aa-95bc-940d17f222d4")
+		)
+		(pin "1"
+			(uuid "9eac80aa-1097-47d4-a931-0e27ee9df939")
+		)
+		(instances
+			(project "huebris"
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/07b3b583-1f43-40ac-b612-ffbba9b2f0b7"
+					(reference "R14")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/4cc92af7-4b5d-472e-a9f5-88fb007a7411"
+					(reference "R6")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/5ed115c3-9485-4679-b16c-ce93ac8d4e92"
+					(reference "R10")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/ebda8d37-c849-46f2-bad1-5b37d6d86210"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 97.79 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "45dff7de-cb8c-42d9-a190-c660f103f132")
+		(property "Reference" "JP4"
+			(at 97.79 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 97.79 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 97.79 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 97.79 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d2972e54-0cc1-4b3d-995d-c975e0ce5291")
+		)
+		(pin "1"
+			(uuid "1a68f771-c424-49d7-a128-274affb543b8")
+		)
+		(instances
+			(project "huebris"
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/07b3b583-1f43-40ac-b612-ffbba9b2f0b7"
+					(reference "JP16")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/4cc92af7-4b5d-472e-a9f5-88fb007a7411"
+					(reference "JP8")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/5ed115c3-9485-4679-b16c-ce93ac8d4e92"
+					(reference "JP12")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/ebda8d37-c849-46f2-bad1-5b37d6d86210"
+					(reference "JP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 97.79 67.31 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "550e4136-173e-4412-9ef5-d4eddb3b1ae8")
+		(property "Reference" "JP2"
+			(at 97.79 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 97.79 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 97.79 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 97.79 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c9f3803f-9a02-4317-b1d2-f811a62b1b9b")
+		)
+		(pin "1"
+			(uuid "06ec786a-a490-41b1-8303-42b4811d23e7")
+		)
+		(instances
+			(project "huebris"
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/07b3b583-1f43-40ac-b612-ffbba9b2f0b7"
+					(reference "JP14")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/4cc92af7-4b5d-472e-a9f5-88fb007a7411"
+					(reference "JP6")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/5ed115c3-9485-4679-b16c-ce93ac8d4e92"
+					(reference "JP10")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/ebda8d37-c849-46f2-bad1-5b37d6d86210"
+					(reference "JP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:1Ω_(1R00)_±1%")
+		(at 120.65 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "63a7649c-c5b3-4f63-a1bf-e4676b6b8ed8")
+		(property "Reference" "R1"
+			(at 120.65 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1Ω (1R00) ±1%"
+			(at 120.65 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C17928_R1206"
+			(at 120.65 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010145_UNI-ROYAL-Uniroyal-Elec-1206W4F100KT5E_C17928.pdf"
+			(at 118.364 54.483 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1Ω (1R00) ±1%"
+			(at 120.65 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17928"
+			(at 120.65 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(厚声)"
+			(at 120.65 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0a73a635-8a97-4c8d-9a4e-d4f9d1277914")
+		)
+		(pin "1"
+			(uuid "832cc432-548b-4251-a717-9277b9b2c136")
+		)
+		(instances
+			(project "huebris"
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/07b3b583-1f43-40ac-b612-ffbba9b2f0b7"
+					(reference "R13")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/4cc92af7-4b5d-472e-a9f5-88fb007a7411"
+					(reference "R5")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/5ed115c3-9485-4679-b16c-ce93ac8d4e92"
+					(reference "R9")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/ebda8d37-c849-46f2-bad1-5b37d6d86210"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Bridged")
+		(at 97.79 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8abd5f91-ba1f-43d8-a0dd-dc85d0f51b15")
+		(property "Reference" "JP1"
+			(at 97.79 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SolderJumper_2_Bridged"
+			(at 97.79 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 97.79 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, closed/bridged"
+			(at 97.79 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "56ee7796-6c6b-4630-b8aa-6d2ea1273e3a")
+		)
+		(pin "1"
+			(uuid "87fc733c-d04b-44d5-934a-741b4818826f")
+		)
+		(instances
+			(project "huebris"
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/07b3b583-1f43-40ac-b612-ffbba9b2f0b7"
+					(reference "JP13")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/4cc92af7-4b5d-472e-a9f5-88fb007a7411"
+					(reference "JP5")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/5ed115c3-9485-4679-b16c-ce93ac8d4e92"
+					(reference "JP9")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/ebda8d37-c849-46f2-bad1-5b37d6d86210"
+					(reference "JP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 97.79 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "abdd7283-0b16-4019-b705-7619705699f5")
+		(property "Reference" "JP3"
+			(at 97.79 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 97.79 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 97.79 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 97.79 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "afffe8e4-d1b9-4443-b73f-70064c625128")
+		)
+		(pin "1"
+			(uuid "04d79c1e-0bc7-4799-9f27-847c06a606f1")
+		)
+		(instances
+			(project "huebris"
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/07b3b583-1f43-40ac-b612-ffbba9b2f0b7"
+					(reference "JP15")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/4cc92af7-4b5d-472e-a9f5-88fb007a7411"
+					(reference "JP7")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/5ed115c3-9485-4679-b16c-ce93ac8d4e92"
+					(reference "JP11")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/ebda8d37-c849-46f2-bad1-5b37d6d86210"
+					(reference "JP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:1Ω_(1R00)_±1%")
+		(at 120.65 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c9bf5a48-ed2a-467d-a9a9-68cbfff50dbb")
+		(property "Reference" "R4"
+			(at 120.65 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1Ω (1R00) ±1%"
+			(at 120.65 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C17928_R1206"
+			(at 120.65 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010145_UNI-ROYAL-Uniroyal-Elec-1206W4F100KT5E_C17928.pdf"
+			(at 118.364 90.043 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1Ω (1R00) ±1%"
+			(at 120.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17928"
+			(at 120.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(厚声)"
+			(at 120.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ef19ef15-cf97-40df-9d32-9cec4c9461c5")
+		)
+		(pin "1"
+			(uuid "0344a145-1d4b-4f69-8f22-e9b2a8974d21")
+		)
+		(instances
+			(project "huebris"
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/07b3b583-1f43-40ac-b612-ffbba9b2f0b7"
+					(reference "R16")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/4cc92af7-4b5d-472e-a9f5-88fb007a7411"
+					(reference "R8")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/5ed115c3-9485-4679-b16c-ce93ac8d4e92"
+					(reference "R12")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/ebda8d37-c849-46f2-bad1-5b37d6d86210"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

@@ -1,0 +1,1204 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "1e7e320d-91b0-4e11-8d4c-008d30b4a6b3")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Jumper:SolderJumper_2_Open"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_2_Open"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Solder Jumper, 2-pole, open"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Open*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_0_1"
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016) (xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 132.08 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2b85dc32-5667-471a-9405-fa82b43c9cca")
+	)
+	(junction
+		(at 143.51 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8b0c1cfe-2a54-4d0a-9553-90aa60114711")
+	)
+	(junction
+		(at 132.08 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c4847766-97a1-4734-8651-e732ae0a678f")
+	)
+	(junction
+		(at 143.51 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f3119317-be4d-4b46-bef6-71bf70c037de")
+	)
+	(wire
+		(pts
+			(xy 120.65 77.47) (xy 132.08 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b04d43f-1d04-4af3-af70-445cab4d22d5")
+	)
+	(wire
+		(pts
+			(xy 143.51 77.47) (xy 156.21 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53dc1cfb-33b0-4987-b00d-4b9a08a7bb48")
+	)
+	(wire
+		(pts
+			(xy 132.08 77.47) (xy 143.51 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "580b284c-b9ea-439a-88f2-ffd9d67d37e8")
+	)
+	(wire
+		(pts
+			(xy 120.65 59.69) (xy 132.08 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "968952cb-27a5-4a97-ab6e-9b4fa6bbe3e9")
+	)
+	(wire
+		(pts
+			(xy 132.08 59.69) (xy 143.51 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb96effe-4049-4fed-9fd1-7358637d6a12")
+	)
+	(wire
+		(pts
+			(xy 143.51 59.69) (xy 156.21 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd41d1a0-7cf1-4231-af98-2bd813d270ce")
+	)
+	(hierarchical_label "O"
+		(shape output)
+		(at 138.43 77.47 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0a01f44b-4a64-41d3-bdb7-7178ccba18f0")
+	)
+	(hierarchical_label "I"
+		(shape input)
+		(at 138.43 59.69 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f62b4e22-da51-4987-a1f4-818047798da7")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 143.51 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0d682f02-9747-45cd-8648-4b0c6811b88d")
+		(property "Reference" "C3"
+			(at 147.32 72.3899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 147.32 74.9299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 144.4752 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 143.51 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2a1abaec-9576-4c10-bfa7-290323d2762e")
+		)
+		(pin "1"
+			(uuid "c46d4cae-e381-47ba-b37c-1a107a951738")
+		)
+		(instances
+			(project "huebris"
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/1d5ce5e2-412f-4f6e-acb6-e7849853f592"
+					(reference "C7")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/8ef0378d-ae97-4c7a-b1ad-8bf088baf519"
+					(reference "C3")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/cc95ca0d-8fcb-4cfa-83aa-d9f3b3ab7388"
+					(reference "C15")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/ee400a51-3160-4195-8ac8-a5922120fa74"
+					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 132.08 64.77 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "131a8101-d436-4a47-b037-da311d09f752")
+		(property "Reference" "JP18"
+			(at 134.62 64.7699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 134.62 66.0399 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 137.16 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "88ea754b-0942-4a4a-ba2e-ea5b5b10d35e")
+		)
+		(pin "2"
+			(uuid "bca62592-0cc9-4bae-b650-ea6804ca59db")
+		)
+		(instances
+			(project "huebris"
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/1d5ce5e2-412f-4f6e-acb6-e7849853f592"
+					(reference "JP22")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/8ef0378d-ae97-4c7a-b1ad-8bf088baf519"
+					(reference "JP18")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/cc95ca0d-8fcb-4cfa-83aa-d9f3b3ab7388"
+					(reference "JP30")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/ee400a51-3160-4195-8ac8-a5922120fa74"
+					(reference "JP26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 120.65 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "172e1dba-9f7a-4345-9856-eb0737af17e7")
+		(property "Reference" "C1"
+			(at 124.46 72.3899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2nF"
+			(at 124.46 74.9299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.6152 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 120.65 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d2732953-b9b2-40c6-a8d6-642989f811f3")
+		)
+		(pin "1"
+			(uuid "bb56bdcb-2127-4f04-8d12-b5174a7cce20")
+		)
+		(instances
+			(project "huebris"
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/1d5ce5e2-412f-4f6e-acb6-e7849853f592"
+					(reference "C5")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/8ef0378d-ae97-4c7a-b1ad-8bf088baf519"
+					(reference "C1")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/cc95ca0d-8fcb-4cfa-83aa-d9f3b3ab7388"
+					(reference "C13")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/ee400a51-3160-4195-8ac8-a5922120fa74"
+					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 120.65 64.77 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2618c25a-7120-480f-b8d7-681b1634cc37")
+		(property "Reference" "JP17"
+			(at 123.19 64.7699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 123.19 66.0399 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 120.65 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 125.73 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bb24587e-73c4-4a45-9c9c-0805b8e77348")
+		)
+		(pin "2"
+			(uuid "9a9bcd98-00af-44da-8ed7-9fcc76d3644e")
+		)
+		(instances
+			(project "huebris"
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/1d5ce5e2-412f-4f6e-acb6-e7849853f592"
+					(reference "JP21")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/8ef0378d-ae97-4c7a-b1ad-8bf088baf519"
+					(reference "JP17")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/cc95ca0d-8fcb-4cfa-83aa-d9f3b3ab7388"
+					(reference "JP29")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/ee400a51-3160-4195-8ac8-a5922120fa74"
+					(reference "JP25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 143.51 64.77 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7ee596c3-d550-48cf-a922-1300d0b16a24")
+		(property "Reference" "JP19"
+			(at 146.05 64.7699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 146.05 66.0399 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 143.51 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 151.13 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 148.59 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7a0f7dd3-5eeb-4fec-a501-144bb9e23d43")
+		)
+		(pin "2"
+			(uuid "2defad2e-3848-40f8-bee4-955909fda47e")
+		)
+		(instances
+			(project "huebris"
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/1d5ce5e2-412f-4f6e-acb6-e7849853f592"
+					(reference "JP23")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/8ef0378d-ae97-4c7a-b1ad-8bf088baf519"
+					(reference "JP19")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/cc95ca0d-8fcb-4cfa-83aa-d9f3b3ab7388"
+					(reference "JP31")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/ee400a51-3160-4195-8ac8-a5922120fa74"
+					(reference "JP27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 156.21 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a425f924-2569-418a-b83b-d6c810486834")
+		(property "Reference" "C4"
+			(at 160.02 72.3899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 160.02 74.9299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 157.1752 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 156.21 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f9fc862f-e50e-4ce9-b6da-53f4dc8e6ea5")
+		)
+		(pin "1"
+			(uuid "aadc9a2d-4d3a-455d-a62a-ec2888250865")
+		)
+		(instances
+			(project "huebris"
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/1d5ce5e2-412f-4f6e-acb6-e7849853f592"
+					(reference "C8")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/8ef0378d-ae97-4c7a-b1ad-8bf088baf519"
+					(reference "C4")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/cc95ca0d-8fcb-4cfa-83aa-d9f3b3ab7388"
+					(reference "C16")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/ee400a51-3160-4195-8ac8-a5922120fa74"
+					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 156.21 64.77 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c060fac2-4aab-4d4b-8940-8352c5e9e49f")
+		(property "Reference" "JP20"
+			(at 158.75 64.7699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 158.75 66.0399 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 156.21 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 163.83 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 161.29 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a2911df7-d3bb-41db-a794-38dab16c9820")
+		)
+		(pin "2"
+			(uuid "df4161d5-4247-4009-aec7-ec8956607247")
+		)
+		(instances
+			(project "huebris"
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/1d5ce5e2-412f-4f6e-acb6-e7849853f592"
+					(reference "JP24")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/8ef0378d-ae97-4c7a-b1ad-8bf088baf519"
+					(reference "JP20")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/cc95ca0d-8fcb-4cfa-83aa-d9f3b3ab7388"
+					(reference "JP32")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/ee400a51-3160-4195-8ac8-a5922120fa74"
+					(reference "JP28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 132.08 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d5cee325-cdc5-458d-86ac-0f6bae0b1a82")
+		(property "Reference" "C2"
+			(at 135.89 72.3899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10nF"
+			(at 135.89 74.9299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 133.0452 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 132.08 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "eabdd6e1-b9a0-4794-8f5d-b0b25f19aff8")
+		)
+		(pin "1"
+			(uuid "2f4b7be7-f920-4b10-95e8-4fa05ecfbfce")
+		)
+		(instances
+			(project "huebris"
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/1d5ce5e2-412f-4f6e-acb6-e7849853f592"
+					(reference "C6")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/8ef0378d-ae97-4c7a-b1ad-8bf088baf519"
+					(reference "C2")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/cc95ca0d-8fcb-4cfa-83aa-d9f3b3ab7388"
+					(reference "C14")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d/ee400a51-3160-4195-8ac8-a5922120fa74"
+					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+)
