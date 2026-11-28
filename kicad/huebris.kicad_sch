@@ -3,12 +3,144 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "06945b66-fe40-4586-b150-759b638a8774")
-	(paper "A4")
+	(paper "A3")
 	(title_block
 		(title "Test Module")
 		(rev "1")
 	)
 	(lib_symbols
+		(symbol "lcsc_imported:10KΩ_(1002)_±1%"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "10KΩ (1002) ±1%"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "lcsc_footprints:C25804_R0603"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
+				(at -2.286 0.127 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "10KΩ (1002) ±1%"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C25804"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL(厚声)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "10KΩ_(1002)_±1%_1_1"
+				(rectangle
+					(start -2.54 1.016)
+					(end 2.54 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "lcsc_imported:RP2354B_C39843328"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1574,6 +1706,150 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "lcsc_imported:SDNT1608X103F3950FTF"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SDNT1608X103F3950FTF"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "lcsc_footprints:C279936_R0603"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2110081430_Sunlord-SDNT1608X103F3950FTF_C279936.pdf"
+				(at -2.286 0.127 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "SDNT1608X103F3950FTF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C279936"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Sunlord(顺络)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SDNT1608X103F3950FTF_1_1"
+				(rectangle
+					(start -3.81 1.27)
+					(end 3.81 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.175 3.175) (xy -2.413 -2.413) (xy -3.683 -2.413)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at -7.62 0 0)
+					(length 3.81)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(symbol
 		(lib_id "lcsc_imported:RP2354B_C39843328")
@@ -1914,8 +2190,212 @@
 			)
 		)
 	)
+	(symbol
+		(lib_id "lcsc_imported:SDNT1608X103F3950FTF")
+		(at 148.59 181.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c00554f6-7290-4e5a-9c3c-503d7a0501d0")
+		(property "Reference" "R223"
+			(at 148.59 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SDNT1608X103F3950FTF"
+			(at 148.59 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C279936_R0603"
+			(at 148.59 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2110081430_Sunlord-SDNT1608X103F3950FTF_C279936.pdf"
+			(at 146.304 181.483 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "SDNT1608X103F3950FTF"
+			(at 148.59 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C279936"
+			(at 148.59 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Sunlord(顺络)"
+			(at 148.59 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "52c26358-7b82-469b-a4df-20dd869f8dc4")
+		)
+		(pin "2"
+			(uuid "611d6267-1578-464f-a6f4-9e3620db5bdd")
+		)
+		(instances
+			(project "huebris"
+				(path "/06945b66-fe40-4586-b150-759b638a8774"
+					(reference "R223")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:10KΩ_(1002)_±1%")
+		(at 118.11 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ff4537e7-fbcb-453a-99a3-712db1c25f20")
+		(property "Reference" "R224"
+			(at 118.11 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10KΩ (1002) ±1%"
+			(at 118.11 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C25804_R0603"
+			(at 118.11 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
+			(at 115.824 182.753 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10KΩ (1002) ±1%"
+			(at 118.11 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 118.11 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(厚声)"
+			(at 118.11 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1e043262-f932-4917-9b28-e9d25bc54dfd")
+		)
+		(pin "1"
+			(uuid "4df047b1-4697-4cb1-904d-1a587e5fb48d")
+		)
+		(instances
+			(project "huebris"
+				(path "/06945b66-fe40-4586-b150-759b638a8774"
+					(reference "R224")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(sheet
-		(at 119.38 30.48)
+		(at 39.37 27.94)
 		(size 17.78 33.02)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1930,7 +2410,7 @@
 		)
 		(uuid "3e83ecbc-9ae3-4412-8ab0-3916e480231d")
 		(property "Sheetname" "LED"
-			(at 119.38 29.7684 0)
+			(at 39.37 27.2284 0)
 			(show_name yes)
 			(do_not_autoplace no)
 			(effects
@@ -1941,7 +2421,7 @@
 			)
 		)
 		(property "Sheetfile" "led_module.kicad_sch"
-			(at 76.708 37.846 0)
+			(at -3.302 35.306 0)
 			(hide yes)
 			(show_name yes)
 			(do_not_autoplace no)
@@ -1953,128 +2433,8 @@
 			)
 		)
 		(pin "B_rail" input
-			(at 119.38 38.1 180)
+			(at 57.15 35.56 0)
 			(uuid "123f8dd8-4b38-4cc9-b87c-81fcbc389aa1")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "G_rail" input
-			(at 119.38 35.56 180)
-			(uuid "a07b6605-5a36-49e5-a06c-da81e8d11c70")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "Gnd" input
-			(at 119.38 45.72 180)
-			(uuid "91ac522b-41ec-4ecd-bbdf-a5af2750e413")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "Op Amp Rail" input
-			(at 119.38 43.18 180)
-			(uuid "8340aaa1-01b0-45a2-af97-90d8bfbfb78b")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "R_rail" input
-			(at 119.38 33.02 180)
-			(uuid "e1b13b3b-666d-4a94-966c-35ac06a222a6")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "W_rail" input
-			(at 119.38 40.64 180)
-			(uuid "91aed1d4-8649-41bc-8992-27bc7fe48edd")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "Thermal Pad" passive
-			(at 119.38 60.96 180)
-			(uuid "31ed6e5f-c292-49f4-9ad0-868f1c2dac31")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "B_pwm" input
-			(at 119.38 53.34 180)
-			(uuid "3cb15bdd-f00c-4eab-b231-e37c71e021aa")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "G_pwm" input
-			(at 119.38 50.8 180)
-			(uuid "b20492e9-1ef3-4d4f-a16f-ecbcafca8a68")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "R_pwm" input
-			(at 119.38 48.26 180)
-			(uuid "4875f6d8-ad41-43c3-a646-c55d5bfba037")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "Vref_pwm" input
-			(at 119.38 58.42 180)
-			(uuid "313bbeff-1d43-4dca-a92c-2566d2b4e3e4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "W_pwm" input
-			(at 119.38 55.88 180)
-			(uuid "3a5c077d-d2af-4ca9-920a-2acd9896d6d3")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "Vref_DC" output
-			(at 137.16 33.02 0)
-			(uuid "48181666-9348-4a0d-a9ca-1732fd51f641")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2082,10 +2442,1010 @@
 				(justify right)
 			)
 		)
+		(pin "G_rail" input
+			(at 57.15 33.02 0)
+			(uuid "a07b6605-5a36-49e5-a06c-da81e8d11c70")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Gnd" input
+			(at 57.15 43.18 0)
+			(uuid "91ac522b-41ec-4ecd-bbdf-a5af2750e413")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Op Amp Rail" input
+			(at 57.15 40.64 0)
+			(uuid "8340aaa1-01b0-45a2-af97-90d8bfbfb78b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "R_rail" input
+			(at 57.15 30.48 0)
+			(uuid "e1b13b3b-666d-4a94-966c-35ac06a222a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "W_rail" input
+			(at 57.15 38.1 0)
+			(uuid "91aed1d4-8649-41bc-8992-27bc7fe48edd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Thermal Pad" passive
+			(at 57.15 58.42 0)
+			(uuid "31ed6e5f-c292-49f4-9ad0-868f1c2dac31")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "B_pwm" input
+			(at 57.15 50.8 0)
+			(uuid "3cb15bdd-f00c-4eab-b231-e37c71e021aa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "G_pwm" input
+			(at 57.15 48.26 0)
+			(uuid "b20492e9-1ef3-4d4f-a16f-ecbcafca8a68")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "R_pwm" input
+			(at 57.15 45.72 0)
+			(uuid "4875f6d8-ad41-43c3-a646-c55d5bfba037")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Vref_pwm" input
+			(at 57.15 55.88 0)
+			(uuid "313bbeff-1d43-4dca-a92c-2566d2b4e3e4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "W_pwm" input
+			(at 57.15 53.34 0)
+			(uuid "3a5c077d-d2af-4ca9-920a-2acd9896d6d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Vref_DC" output
+			(at 39.37 30.48 180)
+			(uuid "48181666-9348-4a0d-a9ca-1732fd51f641")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774"
 					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 77.47 69.85)
+		(size 17.78 33.02)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4d64949b-0a4f-45d6-9cc3-2a7735385226")
+		(property "Sheetname" "LED4"
+			(at 77.47 69.1384 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "led_module.kicad_sch"
+			(at 34.798 77.216 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "B_rail" input
+			(at 95.25 77.47 0)
+			(uuid "e916a256-fe93-4316-ab40-3085b3b083b9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "G_rail" input
+			(at 95.25 74.93 0)
+			(uuid "024820d7-be7e-44b9-a02d-d12f95f078f4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Gnd" input
+			(at 95.25 85.09 0)
+			(uuid "6c7da5e0-b8f2-4114-904e-2d4dff60b081")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Op Amp Rail" input
+			(at 95.25 82.55 0)
+			(uuid "71584d2e-20fb-4a7d-8556-15adb59f76a9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "R_rail" input
+			(at 95.25 72.39 0)
+			(uuid "b6270d19-782d-4d34-80b8-d78879044ca7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "W_rail" input
+			(at 95.25 80.01 0)
+			(uuid "f27870d3-697b-46fc-9fde-c2765fcf877c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Thermal Pad" passive
+			(at 95.25 100.33 0)
+			(uuid "d550fef4-b0c4-49a3-af87-89c3264de119")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "B_pwm" input
+			(at 95.25 92.71 0)
+			(uuid "c39c8a50-29ad-487d-bf6d-722e4188b8e7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "G_pwm" input
+			(at 95.25 90.17 0)
+			(uuid "bc0e7b74-f515-4f84-bfd0-7efc1ee24561")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "R_pwm" input
+			(at 95.25 87.63 0)
+			(uuid "000232f3-e29c-4f80-86da-63c34698a633")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Vref_pwm" input
+			(at 95.25 97.79 0)
+			(uuid "6bcaf3b0-af66-4033-8fa8-6e72d3529944")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "W_pwm" input
+			(at 95.25 95.25 0)
+			(uuid "9e336a71-1a97-4579-af8d-94245b257642")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Vref_DC" output
+			(at 77.47 72.39 180)
+			(uuid "6375c5c4-bda1-4bd2-99fb-617ced8df1d4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "huebris"
+				(path "/06945b66-fe40-4586-b150-759b638a8774"
+					(page "38")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 115.57 69.85)
+		(size 17.78 33.02)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "649be17b-b4a0-484c-8f0b-7daadac01b68")
+		(property "Sheetname" "LED5"
+			(at 115.57 69.1384 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "led_module.kicad_sch"
+			(at 72.898 77.216 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "B_rail" input
+			(at 133.35 77.47 0)
+			(uuid "54836989-ec7c-4de6-8892-d3402244c888")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "G_rail" input
+			(at 133.35 74.93 0)
+			(uuid "9721cbaa-1e4b-44b4-946f-aa894c555f1c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Gnd" input
+			(at 133.35 85.09 0)
+			(uuid "4c2d9f55-edfa-4dad-9deb-cc8dbd39fed1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Op Amp Rail" input
+			(at 133.35 82.55 0)
+			(uuid "0e70e9a7-4947-46d7-b181-fb11310d7609")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "R_rail" input
+			(at 133.35 72.39 0)
+			(uuid "e5aae885-9d90-42d0-bc40-20152ad697b9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "W_rail" input
+			(at 133.35 80.01 0)
+			(uuid "2c1dd66b-845a-4180-853c-c24f7d91e705")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Thermal Pad" passive
+			(at 133.35 100.33 0)
+			(uuid "48bbd7b8-303f-45be-a8ca-2f8facd40338")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "B_pwm" input
+			(at 133.35 92.71 0)
+			(uuid "cd8fb33c-46ae-40e1-9190-f64008a1d886")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "G_pwm" input
+			(at 133.35 90.17 0)
+			(uuid "aeda50fb-7a92-4f27-8537-37762b2b6fcd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "R_pwm" input
+			(at 133.35 87.63 0)
+			(uuid "0998cbfb-803a-455f-9c61-86447bcae0a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Vref_pwm" input
+			(at 133.35 97.79 0)
+			(uuid "596bd3c7-8398-4bee-b12e-465610f5840c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "W_pwm" input
+			(at 133.35 95.25 0)
+			(uuid "3f812577-6efb-41b3-879a-f7d8bf8235cf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Vref_DC" output
+			(at 115.57 72.39 180)
+			(uuid "4d733250-b04b-4b17-8472-0dbaecfb67b7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "huebris"
+				(path "/06945b66-fe40-4586-b150-759b638a8774"
+					(page "47")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 115.57 27.94)
+		(size 17.78 33.02)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6ec05f5c-2671-47b5-a5e2-0d91f95db230")
+		(property "Sheetname" "LED2"
+			(at 115.57 27.2284 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "led_module.kicad_sch"
+			(at 72.898 35.306 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "B_rail" input
+			(at 133.35 35.56 0)
+			(uuid "d14a3caf-b6f9-4d87-b679-5f3fbd05c87d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "G_rail" input
+			(at 133.35 33.02 0)
+			(uuid "9f21e6fe-b46e-4bbd-a4d4-282aa47151f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Gnd" input
+			(at 133.35 43.18 0)
+			(uuid "55a0852c-9f03-40f6-8a08-163620cb1656")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Op Amp Rail" input
+			(at 133.35 40.64 0)
+			(uuid "eae1d2af-e22a-43a2-b518-3a515b0cb360")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "R_rail" input
+			(at 133.35 30.48 0)
+			(uuid "8cf25ab5-7031-4dae-bfa3-4c6e1365aecc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "W_rail" input
+			(at 133.35 38.1 0)
+			(uuid "a06b786e-5b3a-4bf9-8cb8-79999b23b20e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Thermal Pad" passive
+			(at 133.35 58.42 0)
+			(uuid "6913c473-1a67-4291-819b-a9d8580ba0de")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "B_pwm" input
+			(at 133.35 50.8 0)
+			(uuid "ef8db8c2-e58c-4bfb-b28d-ca5a153e5a46")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "G_pwm" input
+			(at 133.35 48.26 0)
+			(uuid "768d5551-d044-4a42-881c-8f8ed2668737")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "R_pwm" input
+			(at 133.35 45.72 0)
+			(uuid "37ae193c-1713-4190-98bf-63a51962cb76")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Vref_pwm" input
+			(at 133.35 55.88 0)
+			(uuid "ad704cc4-8305-4a53-aac4-e9a426db75f4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "W_pwm" input
+			(at 133.35 53.34 0)
+			(uuid "c86118ad-8411-4d64-b56f-9f34ef521cf0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Vref_DC" output
+			(at 115.57 30.48 180)
+			(uuid "529a8b5b-a8c9-4f14-9e21-9f48d5439d3b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "huebris"
+				(path "/06945b66-fe40-4586-b150-759b638a8774"
+					(page "20")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 77.47 27.94)
+		(size 17.78 33.02)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9fb786e5-c9ef-4b95-98ab-af567e5bda20")
+		(property "Sheetname" "LED1"
+			(at 77.47 27.2284 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "led_module.kicad_sch"
+			(at 34.798 35.306 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "B_rail" input
+			(at 95.25 35.56 0)
+			(uuid "88c07412-00c4-4654-9231-5a20dd05e30a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "G_rail" input
+			(at 95.25 33.02 0)
+			(uuid "8396b037-035e-4a9e-a776-68d44fd2837c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Gnd" input
+			(at 95.25 43.18 0)
+			(uuid "7e4355a5-cf34-416c-9381-0c859ce86f5d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Op Amp Rail" input
+			(at 95.25 40.64 0)
+			(uuid "bf53847f-d8ef-40e8-aa3f-76c8e553c148")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "R_rail" input
+			(at 95.25 30.48 0)
+			(uuid "e0d8750c-b291-4109-9d2b-f25e8bda2b2e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "W_rail" input
+			(at 95.25 38.1 0)
+			(uuid "ef2960b1-d946-4f50-9661-8d1259f48fb4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Thermal Pad" passive
+			(at 95.25 58.42 0)
+			(uuid "6f244b53-c9f0-4c0f-b99c-2d37152d3907")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "B_pwm" input
+			(at 95.25 50.8 0)
+			(uuid "d24dadc4-1766-4b35-bab5-fb80a6f3d2b8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "G_pwm" input
+			(at 95.25 48.26 0)
+			(uuid "8026ea50-1493-4e74-bc72-c9ae54a39ca0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "R_pwm" input
+			(at 95.25 45.72 0)
+			(uuid "3209fd8e-20c9-4272-919f-80a50ee23437")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Vref_pwm" input
+			(at 95.25 55.88 0)
+			(uuid "9b9fe96a-897d-498e-8cc7-ce0b68b6de2b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "W_pwm" input
+			(at 95.25 53.34 0)
+			(uuid "36caf66e-d7e6-42af-b90a-c30e7a739cf3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Vref_DC" output
+			(at 77.47 30.48 180)
+			(uuid "337b1d0d-8a53-440c-8df3-58fde6206d28")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "huebris"
+				(path "/06945b66-fe40-4586-b150-759b638a8774"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 39.37 69.85)
+		(size 17.78 33.02)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fdf52a42-0e18-4366-b9fa-af78b9f4cee1")
+		(property "Sheetname" "LED3"
+			(at 39.37 69.1384 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "led_module.kicad_sch"
+			(at -3.302 77.216 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "B_rail" input
+			(at 57.15 77.47 0)
+			(uuid "835b9be7-d557-4344-9451-bb0da7294b5c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "G_rail" input
+			(at 57.15 74.93 0)
+			(uuid "b8de5d6b-d179-45cd-a1b1-498108ec5777")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Gnd" input
+			(at 57.15 85.09 0)
+			(uuid "2ebab5e7-a7d9-4b2b-94fd-406008ce9529")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Op Amp Rail" input
+			(at 57.15 82.55 0)
+			(uuid "afb21e0c-f2c5-45bd-bb9d-3234dcd0a67b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "R_rail" input
+			(at 57.15 72.39 0)
+			(uuid "fabcce5d-5701-49c7-8097-9966238eacb7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "W_rail" input
+			(at 57.15 80.01 0)
+			(uuid "f77689c7-730e-4fa2-82a0-c1f40cc69c96")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Thermal Pad" passive
+			(at 57.15 100.33 0)
+			(uuid "b416fd4e-6353-4875-82c2-44bb9f807438")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "B_pwm" input
+			(at 57.15 92.71 0)
+			(uuid "43b5f152-f326-4147-abf1-7775b9940e82")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "G_pwm" input
+			(at 57.15 90.17 0)
+			(uuid "afb0875c-cb04-4b7c-abad-10d6ab9e158f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "R_pwm" input
+			(at 57.15 87.63 0)
+			(uuid "126c4074-790d-4ae0-ba02-e1e8ea41e054")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Vref_pwm" input
+			(at 57.15 97.79 0)
+			(uuid "7be6b97e-c4fc-4bbe-9878-e72d79f6025e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "W_pwm" input
+			(at 57.15 95.25 0)
+			(uuid "523bf211-2d82-4202-b623-05452c52adfc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Vref_DC" output
+			(at 39.37 72.39 180)
+			(uuid "6a780a71-1982-4c4e-a710-38c71f037577")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "huebris"
+				(path "/06945b66-fe40-4586-b150-759b638a8774"
+					(page "29")
 				)
 			)
 		)

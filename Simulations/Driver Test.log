@@ -1,6 +1,6 @@
 LTspice 26.1.1 for Windows
-Circuit: C:\Users\Davey\Documents\GitHub\huebris\Driver Test.net
-Start Time: Mon Nov 23 19:12:03 2026
+Circuit: C:\Users\Davey\Documents\GitHub\huebris\Simulations\Driver Test.net
+Start Time: Fri Nov 27 22:01:50 2026
 solver = Normal
 Maximum thread count: 16
 tnom = 27
@@ -14,13 +14,13 @@ Direct Newton iteration failed to find operating point.
 Starting Gmin stepping
 Gmin stepping succeeded in finding the operating point.
 
-Total elapsed time: 5.757 seconds.
-Total iterations: 2595309
+Total elapsed time: 12.397 seconds.
+Total iterations: 2305528
 
 Files loaded:
-C:\Users\Davey\Documents\GitHub\huebris\Driver Test.net
+C:\Users\Davey\Documents\GitHub\huebris\Simulations\Driver Test.net
 C:\Users\Davey\AppData\Local\LTspice\lib\cmp\standard.mos
-C:\Users\Davey\Documents\GitHub\huebris\SI2302.lib
-C:\Users\Davey\Documents\GitHub\huebris\AO3400A.lib
+C:\Users\Davey\Documents\GitHub\huebris\Simulations\lib\SI2302.lib
+C:\Users\Davey\Documents\GitHub\huebris\Simulations\lib\AO3400A.lib
 C:\Users\Davey\AppData\Local\LTspice\lib\sub\UniversalOpAmp2.lib
 

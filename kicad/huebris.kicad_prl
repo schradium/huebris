@@ -121,7 +121,14 @@
     "files": []
   },
   "schematic": {
-    "hierarchy_collapsed": [],
+    "hierarchy_collapsed": [
+      "/3e83ecbc-9ae3-4412-8ab0-3916e480231d/",
+      "/9fb786e5-c9ef-4b95-98ab-af567e5bda20/",
+      "/6ec05f5c-2671-47b5-a5e2-0d91f95db230/",
+      "/fdf52a42-0e18-4366-b9fa-af78b9f4cee1/",
+      "/4d64949b-0a4f-45d6-9cc3-2a7735385226/",
+      "/649be17b-b4a0-484c-8f0b-7daadac01b68/"
+    ],
     "selection_filter": {
       "graphics": true,
       "images": true,

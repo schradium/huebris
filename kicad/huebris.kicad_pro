@@ -668,7 +668,7 @@
         "uuid": "06945b66-fe40-4586-b150-759b638a8774"
       }
     ],
-    "used_designators": "#PWR1-11,C1-21,JP1-36,Q1-8,R1-37,TP1-8,U1-5",
+    "used_designators": "#PWR1-132,C1-252,JP1-432,Q1-96,R1-444,TP1-96,U1-26",
     "variants": []
   },
   "sheets": [
@@ -707,6 +707,186 @@
     [
       "ee400a51-3160-4195-8ac8-a5922120fa74",
       "Cap Selector2"
+    ],
+    [
+      "cc95ca0d-8fcb-4cfa-83aa-d9f3b3ab7388",
+      "Cap Selector3"
+    ],
+    [
+      "9fb786e5-c9ef-4b95-98ab-af567e5bda20",
+      "LED1"
+    ],
+    [
+      "ebda8d37-c849-46f2-bad1-5b37d6d86210",
+      "Rsense"
+    ],
+    [
+      "07b3b583-1f43-40ac-b612-ffbba9b2f0b7",
+      "Rsense3"
+    ],
+    [
+      "5ed115c3-9485-4679-b16c-ce93ac8d4e92",
+      "Rsense2"
+    ],
+    [
+      "4cc92af7-4b5d-472e-a9f5-88fb007a7411",
+      "Rsense1"
+    ],
+    [
+      "ee400a51-3160-4195-8ac8-a5922120fa74",
+      "Cap Selector2"
+    ],
+    [
+      "1d5ce5e2-412f-4f6e-acb6-e7849853f592",
+      "Cap Selector1"
+    ],
+    [
+      "8ef0378d-ae97-4c7a-b1ad-8bf088baf519",
+      "Cap Selector"
+    ],
+    [
+      "cc95ca0d-8fcb-4cfa-83aa-d9f3b3ab7388",
+      "Cap Selector3"
+    ],
+    [
+      "6ec05f5c-2671-47b5-a5e2-0d91f95db230",
+      "LED2"
+    ],
+    [
+      "ebda8d37-c849-46f2-bad1-5b37d6d86210",
+      "Rsense"
+    ],
+    [
+      "07b3b583-1f43-40ac-b612-ffbba9b2f0b7",
+      "Rsense3"
+    ],
+    [
+      "5ed115c3-9485-4679-b16c-ce93ac8d4e92",
+      "Rsense2"
+    ],
+    [
+      "4cc92af7-4b5d-472e-a9f5-88fb007a7411",
+      "Rsense1"
+    ],
+    [
+      "ee400a51-3160-4195-8ac8-a5922120fa74",
+      "Cap Selector2"
+    ],
+    [
+      "1d5ce5e2-412f-4f6e-acb6-e7849853f592",
+      "Cap Selector1"
+    ],
+    [
+      "8ef0378d-ae97-4c7a-b1ad-8bf088baf519",
+      "Cap Selector"
+    ],
+    [
+      "cc95ca0d-8fcb-4cfa-83aa-d9f3b3ab7388",
+      "Cap Selector3"
+    ],
+    [
+      "fdf52a42-0e18-4366-b9fa-af78b9f4cee1",
+      "LED3"
+    ],
+    [
+      "ebda8d37-c849-46f2-bad1-5b37d6d86210",
+      "Rsense"
+    ],
+    [
+      "07b3b583-1f43-40ac-b612-ffbba9b2f0b7",
+      "Rsense3"
+    ],
+    [
+      "5ed115c3-9485-4679-b16c-ce93ac8d4e92",
+      "Rsense2"
+    ],
+    [
+      "4cc92af7-4b5d-472e-a9f5-88fb007a7411",
+      "Rsense1"
+    ],
+    [
+      "ee400a51-3160-4195-8ac8-a5922120fa74",
+      "Cap Selector2"
+    ],
+    [
+      "1d5ce5e2-412f-4f6e-acb6-e7849853f592",
+      "Cap Selector1"
+    ],
+    [
+      "8ef0378d-ae97-4c7a-b1ad-8bf088baf519",
+      "Cap Selector"
+    ],
+    [
+      "cc95ca0d-8fcb-4cfa-83aa-d9f3b3ab7388",
+      "Cap Selector3"
+    ],
+    [
+      "4d64949b-0a4f-45d6-9cc3-2a7735385226",
+      "LED4"
+    ],
+    [
+      "ebda8d37-c849-46f2-bad1-5b37d6d86210",
+      "Rsense"
+    ],
+    [
+      "07b3b583-1f43-40ac-b612-ffbba9b2f0b7",
+      "Rsense3"
+    ],
+    [
+      "5ed115c3-9485-4679-b16c-ce93ac8d4e92",
+      "Rsense2"
+    ],
+    [
+      "4cc92af7-4b5d-472e-a9f5-88fb007a7411",
+      "Rsense1"
+    ],
+    [
+      "ee400a51-3160-4195-8ac8-a5922120fa74",
+      "Cap Selector2"
+    ],
+    [
+      "1d5ce5e2-412f-4f6e-acb6-e7849853f592",
+      "Cap Selector1"
+    ],
+    [
+      "8ef0378d-ae97-4c7a-b1ad-8bf088baf519",
+      "Cap Selector"
+    ],
+    [
+      "cc95ca0d-8fcb-4cfa-83aa-d9f3b3ab7388",
+      "Cap Selector3"
+    ],
+    [
+      "649be17b-b4a0-484c-8f0b-7daadac01b68",
+      "LED5"
+    ],
+    [
+      "ebda8d37-c849-46f2-bad1-5b37d6d86210",
+      "Rsense"
+    ],
+    [
+      "07b3b583-1f43-40ac-b612-ffbba9b2f0b7",
+      "Rsense3"
+    ],
+    [
+      "5ed115c3-9485-4679-b16c-ce93ac8d4e92",
+      "Rsense2"
+    ],
+    [
+      "4cc92af7-4b5d-472e-a9f5-88fb007a7411",
+      "Rsense1"
+    ],
+    [
+      "ee400a51-3160-4195-8ac8-a5922120fa74",
+      "Cap Selector2"
+    ],
+    [
+      "1d5ce5e2-412f-4f6e-acb6-e7849853f592",
+      "Cap Selector1"
+    ],
+    [
+      "8ef0378d-ae97-4c7a-b1ad-8bf088baf519",
+      "Cap Selector"
     ],
     [
       "cc95ca0d-8fcb-4cfa-83aa-d9f3b3ab7388",

@@ -2548,19 +2548,19 @@
 		(uuid "042c5825-5c1c-4f25-a878-f2d008d4521e")
 	)
 	(junction
-		(at 109.22 102.87)
+		(at 95.25 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0581876c-ce0b-4adb-8772-a9bcb750fe18")
 	)
 	(junction
-		(at 88.9 39.37)
+		(at 74.93 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0b892e34-f02e-4972-a119-de47f755b7cd")
 	)
 	(junction
-		(at 63.5 67.31)
+		(at 49.53 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "10161aad-a5dc-4132-98ed-3330b729091d")
@@ -2572,13 +2572,7 @@
 		(uuid "1029307f-ee5b-4e8b-8a55-614b1a2deab8")
 	)
 	(junction
-		(at 208.28 67.31)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1b030e74-2bdb-4d4c-9786-caac070761ac")
-	)
-	(junction
-		(at 88.9 81.28)
+		(at 74.93 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1b2b966f-fba7-4231-80b4-31480b6ac3b4")
@@ -2602,7 +2596,13 @@
 		(uuid "268292d0-31b9-45a0-b09c-4fe7d0c44090")
 	)
 	(junction
-		(at 109.22 146.05)
+		(at 208.28 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2af22866-a662-4c7e-9726-d67ef7c35d7e")
+	)
+	(junction
+		(at 95.25 146.05)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2c524e57-e813-461e-93aa-3ebe327638db")
@@ -2620,7 +2620,7 @@
 		(uuid "334c3c19-2ec9-4aed-9e79-d54e68b41d63")
 	)
 	(junction
-		(at 109.22 71.12)
+		(at 95.25 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "33ba5bf2-8bee-46c2-8884-8131a3890523")
@@ -2632,19 +2632,19 @@
 		(uuid "3d02080b-15e7-4548-9b98-6926e71aca13")
 	)
 	(junction
-		(at 88.9 49.53)
+		(at 74.93 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3dc8d624-6fa8-441f-ad4e-4ae217be569f")
 	)
 	(junction
-		(at 118.11 99.06)
+		(at 104.14 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "40ed436a-f869-437f-8154-31e8dbb72daa")
 	)
 	(junction
-		(at 109.22 39.37)
+		(at 95.25 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4726380f-6095-47a8-9076-5cd28703eb10")
@@ -2662,7 +2662,7 @@
 		(uuid "4f01703a-bf79-420d-97b6-302f7fbc45a9")
 	)
 	(junction
-		(at 115.57 67.31)
+		(at 101.6 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "59ed395b-5193-4528-a6d0-78757c2baa42")
@@ -2674,31 +2674,31 @@
 		(uuid "5d2227fa-f30d-42cc-a088-11a82ad490be")
 	)
 	(junction
-		(at 88.9 115.57)
+		(at 74.93 115.57)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "655c30f1-a161-41f7-8b49-c561b157f8df")
 	)
 	(junction
-		(at 109.22 113.03)
+		(at 95.25 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6898acf9-d958-4ebd-a701-36e45cdd3535")
 	)
 	(junction
-		(at 118.11 35.56)
+		(at 104.14 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6e4bb798-16b7-4810-9124-612276438bf9")
 	)
 	(junction
-		(at 118.11 132.08)
+		(at 104.14 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "75297b53-f232-4567-97aa-7c45bfee2d57")
 	)
 	(junction
-		(at 88.9 102.87)
+		(at 74.93 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7a5eca1a-3f50-4a7c-8f8d-9d73829f00e0")
@@ -2716,7 +2716,7 @@
 		(uuid "85cf4c25-5020-47e2-9298-83a37d67d4a1")
 	)
 	(junction
-		(at 88.9 71.12)
+		(at 74.93 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8a521fc2-a981-40c4-9041-deb20e595261")
@@ -2734,7 +2734,7 @@
 		(uuid "8d01ff91-8589-45d3-b7ee-92a58f08c653")
 	)
 	(junction
-		(at 88.9 135.89)
+		(at 74.93 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "91fdd3ee-2447-41d6-b106-24977ffc25b7")
@@ -2746,7 +2746,7 @@
 		(uuid "9277962a-90d1-483f-b88b-b9d552e555f0")
 	)
 	(junction
-		(at 88.9 146.05)
+		(at 74.93 146.05)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "954e9192-85b3-41f3-b239-c60306954e89")
@@ -2758,7 +2758,7 @@
 		(uuid "98f025fb-6a52-4906-829f-89288c615308")
 	)
 	(junction
-		(at 88.9 113.03)
+		(at 74.93 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a9577685-df11-4f21-9f45-8e36d02eaad9")
@@ -2770,13 +2770,13 @@
 		(uuid "b332d5a6-27a0-4b77-b668-0d3f932c7fe2")
 	)
 	(junction
-		(at 109.22 49.53)
+		(at 95.25 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b59ce94c-947b-400f-9cd4-4d4c89b28d5c")
 	)
 	(junction
-		(at 52.07 41.91)
+		(at 38.1 41.91)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c3bb1791-8fb8-4254-ad1f-de384aff96d5")
@@ -2794,13 +2794,13 @@
 		(uuid "ca454dcf-e055-46ab-98ad-abe230e52f50")
 	)
 	(junction
-		(at 109.22 81.28)
+		(at 95.25 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cd978453-1e45-48a0-b937-5980990b5871")
 	)
 	(junction
-		(at 109.22 135.89)
+		(at 95.25 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d3541963-cf3e-414b-ae68-9fb308c42ef5")
@@ -2812,19 +2812,19 @@
 		(uuid "d3c5cbee-4616-45e4-b02f-9e4cd2aec5ac")
 	)
 	(junction
-		(at 210.82 67.31)
+		(at 210.82 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d6130537-d030-450c-a37e-854706744371")
 	)
 	(junction
-		(at 88.9 148.59)
+		(at 74.93 148.59)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d6dc9bd0-9e8d-4bda-91ec-0239165c4c4e")
 	)
 	(junction
-		(at 88.9 52.07)
+		(at 74.93 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d94351c6-6b68-4919-b153-a4fa609e0ad6")
@@ -2836,19 +2836,19 @@
 		(uuid "dfb17944-869d-41c3-9d20-7b17f48cba04")
 	)
 	(junction
-		(at 88.9 83.82)
+		(at 74.93 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dfbd7463-e5ad-4603-b9fa-8799fcbef240")
 	)
 	(junction
-		(at 63.5 99.06)
+		(at 49.53 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e1c78c04-132f-4636-b0af-0f59bb7794b1")
 	)
 	(junction
-		(at 63.5 35.56)
+		(at 49.53 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "eb67f9b6-addb-4294-a57a-31a7988395df")
@@ -2913,7 +2913,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 149.86) (xy 109.22 146.05)
+			(xy 95.25 149.86) (xy 95.25 146.05)
 		)
 		(stroke
 			(width 0)
@@ -2933,7 +2933,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 85.09) (xy 118.11 85.09)
+			(xy 95.25 85.09) (xy 104.14 85.09)
 		)
 		(stroke
 			(width 0)
@@ -2953,7 +2953,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 41.91) (xy 52.07 45.72)
+			(xy 38.1 41.91) (xy 38.1 45.72)
 		)
 		(stroke
 			(width 0)
@@ -2973,7 +2973,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 67.31) (xy 109.22 71.12)
+			(xy 95.25 67.31) (xy 95.25 71.12)
 		)
 		(stroke
 			(width 0)
@@ -3003,7 +3003,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 99.06) (xy 88.9 102.87)
+			(xy 74.93 99.06) (xy 74.93 102.87)
 		)
 		(stroke
 			(width 0)
@@ -3013,7 +3013,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 52.07) (xy 88.9 49.53)
+			(xy 74.93 52.07) (xy 74.93 49.53)
 		)
 		(stroke
 			(width 0)
@@ -3033,7 +3033,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 52.07) (xy 88.9 52.07)
+			(xy 68.58 52.07) (xy 74.93 52.07)
 		)
 		(stroke
 			(width 0)
@@ -3043,7 +3043,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 41.91) (xy 52.07 41.91)
+			(xy 30.48 41.91) (xy 38.1 41.91)
 		)
 		(stroke
 			(width 0)
@@ -3053,7 +3053,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 99.06) (xy 109.22 99.06)
+			(xy 104.14 99.06) (xy 95.25 99.06)
 		)
 		(stroke
 			(width 0)
@@ -3063,7 +3063,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 81.28) (xy 88.9 81.28)
+			(xy 95.25 81.28) (xy 74.93 81.28)
 		)
 		(stroke
 			(width 0)
@@ -3083,7 +3083,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 35.56) (xy 130.81 35.56)
+			(xy 104.14 35.56) (xy 130.81 35.56)
 		)
 		(stroke
 			(width 0)
@@ -3093,7 +3093,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 71.12) (xy 109.22 72.39)
+			(xy 95.25 71.12) (xy 95.25 72.39)
 		)
 		(stroke
 			(width 0)
@@ -3103,7 +3103,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 67.31) (xy 227.33 67.31)
+			(xy 223.52 69.85) (xy 227.33 69.85)
 		)
 		(stroke
 			(width 0)
@@ -3113,7 +3113,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 39.37) (xy 109.22 40.64)
+			(xy 95.25 39.37) (xy 95.25 40.64)
 		)
 		(stroke
 			(width 0)
@@ -3133,13 +3133,23 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 132.08) (xy 118.11 132.08)
+			(xy 129.54 132.08) (xy 104.14 132.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "27d3e6c3-8e15-4d72-9dcf-50d799715fc4")
+	)
+	(wire
+		(pts
+			(xy 208.28 29.21) (xy 208.28 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31f44074-c0d6-458b-a02b-d06714c73b2e")
 	)
 	(wire
 		(pts
@@ -3153,7 +3163,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 132.08) (xy 109.22 135.89)
+			(xy 95.25 132.08) (xy 95.25 135.89)
 		)
 		(stroke
 			(width 0)
@@ -3163,7 +3173,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 95.25) (xy 118.11 95.25)
+			(xy 133.35 95.25) (xy 104.14 95.25)
 		)
 		(stroke
 			(width 0)
@@ -3203,7 +3213,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 135.89) (xy 109.22 135.89)
+			(xy 74.93 135.89) (xy 95.25 135.89)
 		)
 		(stroke
 			(width 0)
@@ -3223,7 +3233,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 67.31) (xy 109.22 67.31)
+			(xy 101.6 67.31) (xy 95.25 67.31)
 		)
 		(stroke
 			(width 0)
@@ -3233,7 +3243,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 95.25) (xy 118.11 99.06)
+			(xy 104.14 95.25) (xy 104.14 99.06)
 		)
 		(stroke
 			(width 0)
@@ -3243,7 +3253,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 67.31) (xy 63.5 99.06)
+			(xy 49.53 67.31) (xy 49.53 99.06)
 		)
 		(stroke
 			(width 0)
@@ -3283,7 +3293,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 132.08) (xy 109.22 132.08)
+			(xy 104.14 132.08) (xy 95.25 132.08)
 		)
 		(stroke
 			(width 0)
@@ -3293,7 +3303,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 99.06) (xy 81.28 99.06)
+			(xy 49.53 99.06) (xy 67.31 99.06)
 		)
 		(stroke
 			(width 0)
@@ -3313,7 +3323,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 85.09) (xy 109.22 81.28)
+			(xy 95.25 85.09) (xy 95.25 81.28)
 		)
 		(stroke
 			(width 0)
@@ -3323,7 +3333,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 115.57) (xy 88.9 115.57)
+			(xy 68.58 115.57) (xy 74.93 115.57)
 		)
 		(stroke
 			(width 0)
@@ -3333,7 +3343,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 83.82) (xy 88.9 83.82)
+			(xy 68.58 83.82) (xy 74.93 83.82)
 		)
 		(stroke
 			(width 0)
@@ -3343,7 +3353,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 132.08) (xy 81.28 132.08)
+			(xy 49.53 132.08) (xy 67.31 132.08)
 		)
 		(stroke
 			(width 0)
@@ -3383,7 +3393,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 67.31) (xy 210.82 67.31)
+			(xy 212.09 69.85) (xy 210.82 69.85)
 		)
 		(stroke
 			(width 0)
@@ -3423,7 +3433,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 144.78) (xy 109.22 146.05)
+			(xy 95.25 144.78) (xy 95.25 146.05)
 		)
 		(stroke
 			(width 0)
@@ -3483,7 +3493,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 67.31) (xy 203.2 74.93)
+			(xy 203.2 69.85) (xy 203.2 74.93)
 		)
 		(stroke
 			(width 0)
@@ -3493,7 +3503,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 146.05) (xy 88.9 146.05)
+			(xy 95.25 146.05) (xy 74.93 146.05)
 		)
 		(stroke
 			(width 0)
@@ -3553,13 +3563,23 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 71.12) (xy 109.22 71.12)
+			(xy 74.93 71.12) (xy 95.25 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "7daf8645-fd29-4e23-b187-21ce0de7b1b7")
+	)
+	(wire
+		(pts
+			(xy 208.28 69.85) (xy 210.82 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f540824-d122-46e1-8999-ded9f1aa24f1")
 	)
 	(wire
 		(pts
@@ -3573,7 +3593,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 148.59) (xy 88.9 146.05)
+			(xy 74.93 148.59) (xy 74.93 146.05)
 		)
 		(stroke
 			(width 0)
@@ -3603,7 +3623,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 135.89) (xy 109.22 137.16)
+			(xy 95.25 135.89) (xy 95.25 137.16)
 		)
 		(stroke
 			(width 0)
@@ -3633,7 +3653,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 102.87) (xy 109.22 104.14)
+			(xy 95.25 102.87) (xy 95.25 104.14)
 		)
 		(stroke
 			(width 0)
@@ -3653,7 +3673,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 49.53) (xy 88.9 49.53)
+			(xy 95.25 49.53) (xy 74.93 49.53)
 		)
 		(stroke
 			(width 0)
@@ -3683,23 +3703,13 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 132.08) (xy 88.9 135.89)
+			(xy 74.93 132.08) (xy 74.93 135.89)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "9604d5be-3588-4e0e-a4fe-57c2f8e4ba85")
-	)
-	(wire
-		(pts
-			(xy 208.28 67.31) (xy 208.28 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "99987c04-a59f-4403-8240-b4176635db50")
 	)
 	(wire
 		(pts
@@ -3723,7 +3733,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 102.87) (xy 109.22 102.87)
+			(xy 74.93 102.87) (xy 95.25 102.87)
 		)
 		(stroke
 			(width 0)
@@ -3733,7 +3743,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 116.84) (xy 109.22 113.03)
+			(xy 95.25 116.84) (xy 95.25 113.03)
 		)
 		(stroke
 			(width 0)
@@ -3743,7 +3753,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 39.37) (xy 109.22 39.37)
+			(xy 74.93 39.37) (xy 95.25 39.37)
 		)
 		(stroke
 			(width 0)
@@ -3763,7 +3773,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 80.01) (xy 109.22 81.28)
+			(xy 95.25 80.01) (xy 95.25 81.28)
 		)
 		(stroke
 			(width 0)
@@ -3773,7 +3783,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 35.56) (xy 63.5 67.31)
+			(xy 49.53 35.56) (xy 49.53 67.31)
 		)
 		(stroke
 			(width 0)
@@ -3783,7 +3793,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 83.82) (xy 88.9 81.28)
+			(xy 74.93 83.82) (xy 74.93 81.28)
 		)
 		(stroke
 			(width 0)
@@ -3803,7 +3813,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 148.59) (xy 88.9 148.59)
+			(xy 68.58 148.59) (xy 74.93 148.59)
 		)
 		(stroke
 			(width 0)
@@ -3823,7 +3833,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 35.56) (xy 81.28 35.56)
+			(xy 38.1 35.56) (xy 67.31 35.56)
 		)
 		(stroke
 			(width 0)
@@ -3843,7 +3853,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 67.31) (xy 81.28 67.31)
+			(xy 49.53 67.31) (xy 67.31 67.31)
 		)
 		(stroke
 			(width 0)
@@ -3853,7 +3863,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 48.26) (xy 109.22 49.53)
+			(xy 95.25 48.26) (xy 95.25 49.53)
 		)
 		(stroke
 			(width 0)
@@ -3873,7 +3883,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 113.03) (xy 88.9 113.03)
+			(xy 95.25 113.03) (xy 74.93 113.03)
 		)
 		(stroke
 			(width 0)
@@ -3883,7 +3893,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 35.56) (xy 109.22 39.37)
+			(xy 95.25 35.56) (xy 95.25 39.37)
 		)
 		(stroke
 			(width 0)
@@ -3913,7 +3923,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 111.76) (xy 109.22 113.03)
+			(xy 95.25 111.76) (xy 95.25 113.03)
 		)
 		(stroke
 			(width 0)
@@ -3953,7 +3963,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 74.93) (xy 115.57 67.31)
+			(xy 101.6 74.93) (xy 101.6 67.31)
 		)
 		(stroke
 			(width 0)
@@ -3963,7 +3973,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 35.56) (xy 52.07 41.91)
+			(xy 38.1 35.56) (xy 38.1 41.91)
 		)
 		(stroke
 			(width 0)
@@ -3993,7 +4003,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 67.31) (xy 115.57 67.31)
+			(xy 104.14 67.31) (xy 101.6 67.31)
 		)
 		(stroke
 			(width 0)
@@ -4003,7 +4013,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 35.56) (xy 88.9 39.37)
+			(xy 74.93 35.56) (xy 74.93 39.37)
 		)
 		(stroke
 			(width 0)
@@ -4033,7 +4043,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 116.84) (xy 118.11 116.84)
+			(xy 95.25 116.84) (xy 104.14 116.84)
 		)
 		(stroke
 			(width 0)
@@ -4043,7 +4053,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 67.31) (xy 210.82 67.31)
+			(xy 203.2 69.85) (xy 208.28 69.85)
 		)
 		(stroke
 			(width 0)
@@ -4063,7 +4073,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 149.86) (xy 118.11 149.86)
+			(xy 95.25 149.86) (xy 104.14 149.86)
 		)
 		(stroke
 			(width 0)
@@ -4093,7 +4103,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 99.06) (xy 109.22 102.87)
+			(xy 95.25 99.06) (xy 95.25 102.87)
 		)
 		(stroke
 			(width 0)
@@ -4103,7 +4113,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 74.93) (xy 115.57 74.93)
+			(xy 133.35 74.93) (xy 101.6 74.93)
 		)
 		(stroke
 			(width 0)
@@ -4113,7 +4123,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 53.34) (xy 118.11 53.34)
+			(xy 95.25 53.34) (xy 104.14 53.34)
 		)
 		(stroke
 			(width 0)
@@ -4123,7 +4133,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 99.06) (xy 63.5 132.08)
+			(xy 49.53 99.06) (xy 49.53 132.08)
 		)
 		(stroke
 			(width 0)
@@ -4133,7 +4143,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 35.56) (xy 109.22 35.56)
+			(xy 104.14 35.56) (xy 95.25 35.56)
 		)
 		(stroke
 			(width 0)
@@ -4173,7 +4183,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 115.57) (xy 88.9 113.03)
+			(xy 74.93 115.57) (xy 74.93 113.03)
 		)
 		(stroke
 			(width 0)
@@ -4253,7 +4263,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 67.31) (xy 88.9 71.12)
+			(xy 74.93 67.31) (xy 74.93 71.12)
 		)
 		(stroke
 			(width 0)
@@ -4273,7 +4283,7 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 67.31) (xy 227.33 77.47)
+			(xy 227.33 69.85) (xy 227.33 77.47)
 		)
 		(stroke
 			(width 0)
@@ -4293,7 +4303,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 53.34) (xy 109.22 49.53)
+			(xy 95.25 53.34) (xy 95.25 49.53)
 		)
 		(stroke
 			(width 0)
@@ -4357,7 +4367,7 @@
 	)
 	(hierarchical_label "R_pwm"
 		(shape input)
-		(at 73.66 107.95 270)
+		(at 59.69 107.95 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4368,7 +4378,7 @@
 	)
 	(hierarchical_label "Vref_pwm"
 		(shape input)
-		(at 36.83 41.91 180)
+		(at 22.86 41.91 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4401,7 +4411,7 @@
 	)
 	(hierarchical_label "Vref_DC"
 		(shape output)
-		(at 49.53 41.91 90)
+		(at 35.56 41.91 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4412,7 +4422,7 @@
 	)
 	(hierarchical_label "G_pwm"
 		(shape input)
-		(at 73.66 44.45 270)
+		(at 59.69 44.45 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4423,7 +4433,7 @@
 	)
 	(hierarchical_label "W_pwm"
 		(shape input)
-		(at 73.66 76.2 270)
+		(at 59.69 76.2 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4434,7 +4444,7 @@
 	)
 	(hierarchical_label "B_pwm"
 		(shape input)
-		(at 73.66 140.97 270)
+		(at 59.69 140.97 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4456,7 +4466,7 @@
 	)
 	(symbol
 		(lib_id "lcsc_imported:2N7002_7002")
-		(at 86.36 107.95 0)
+		(at 72.39 107.95 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4467,7 +4477,7 @@
 		(fields_autoplaced yes)
 		(uuid "02859e52-e55f-4d42-a6bf-1353eb65465c")
 		(property "Reference" "Q3"
-			(at 93.98 106.6799 0)
+			(at 80.01 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4478,7 +4488,7 @@
 			)
 		)
 		(property "Value" "2N7002 7002"
-			(at 93.98 109.2199 0)
+			(at 80.01 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4489,7 +4499,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C8545_SOT-23-3_L2_9-W1_3-P1_90-LS2_4-BR"
-			(at 86.36 118.11 0)
+			(at 72.39 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4500,7 +4510,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--2N7002_C8545.pdf"
-			(at 84.074 107.823 0)
+			(at 70.104 107.823 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4511,7 +4521,7 @@
 			)
 		)
 		(property "Description" "2N7002 7002"
-			(at 86.36 107.95 0)
+			(at 72.39 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4522,7 +4532,7 @@
 			)
 		)
 		(property "LCSC" "C8545"
-			(at 86.36 107.95 0)
+			(at 72.39 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4533,7 +4543,7 @@
 			)
 		)
 		(property "Manufacturer" "CJ(江苏长电/长晶)"
-			(at 86.36 107.95 0)
+			(at 72.39 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4544,13 +4554,13 @@
 			)
 		)
 		(pin "2"
-			(uuid "a2c9a3d1-d456-4ac9-be17-56b9ae724747")
+			(uuid "abf9677a-c172-4079-97e9-838b3b3c7807")
 		)
 		(pin "3"
-			(uuid "666c8ba1-7ee6-47b5-8d12-44fdd7ac5b6c")
+			(uuid "996ac288-13d5-4b3e-8f35-18cdc29f23bc")
 		)
 		(pin "1"
-			(uuid "a70bd1b8-f5e5-41e5-ab93-b67f34ce6e62")
+			(uuid "03a25439-776d-4c36-81a0-0e31d3dec882")
 		)
 		(instances
 			(project "huebris"
@@ -4558,12 +4568,32 @@
 					(reference "Q3")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "Q35")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "Q43")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "Q19")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "Q11")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "Q27")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 118.11 81.28 0)
+		(at 104.14 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4574,7 +4604,7 @@
 		(fields_autoplaced yes)
 		(uuid "04d532b4-08c7-4cfe-9439-9e12cd543fdb")
 		(property "Reference" "C19"
-			(at 121.92 80.0099 0)
+			(at 107.95 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4585,7 +4615,7 @@
 			)
 		)
 		(property "Value" "2.2nF"
-			(at 121.92 82.5499 0)
+			(at 107.95 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4596,7 +4626,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 119.0752 85.09 0)
+			(at 105.1052 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4607,7 +4637,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 118.11 81.28 0)
+			(at 104.14 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4618,7 +4648,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 118.11 81.28 0)
+			(at 104.14 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4629,10 +4659,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "19998691-0e27-4666-9bcb-5e5733244ad5")
+			(uuid "2dba7d42-df86-4b29-899b-e4c2d02cadb7")
 		)
 		(pin "2"
-			(uuid "9dd4e435-c627-4ca7-a805-2a10509e706a")
+			(uuid "6974ab75-9090-4ccd-b86e-ccd5f7adc36f")
 		)
 		(instances
 			(project "huebris"
@@ -4640,12 +4670,32 @@
 					(reference "C19")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "C71")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "C76")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "C45")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "C24")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "C66")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 77.47 76.2 90)
+		(at 63.5 76.2 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4655,7 +4705,7 @@
 		(dnp no)
 		(uuid "082d6b4f-9f73-4314-8de0-0d0d090e27e5")
 		(property "Reference" "R21"
-			(at 78.74 70.866 0)
+			(at 64.77 70.866 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4666,7 +4716,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 76.2 70.866 0)
+			(at 62.23 70.866 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4677,7 +4727,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 77.47 77.978 90)
+			(at 63.5 77.978 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4688,7 +4738,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 76.2 0)
+			(at 63.5 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4699,7 +4749,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 77.47 76.2 0)
+			(at 63.5 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4710,15 +4760,35 @@
 			)
 		)
 		(pin "1"
-			(uuid "5d9b7b35-129f-467d-9150-a0a8c2686986")
+			(uuid "5e554300-b747-4324-807e-f1e8551f4c76")
 		)
 		(pin "2"
-			(uuid "22fff069-9dfb-44b8-bf72-d56fd20865fb")
+			(uuid "930046a6-dd80-4766-9efd-78009fa270b5")
 		)
 		(instances
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(reference "R21")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "R135")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "R156")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "R77")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "R40")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "R114")
 					(unit 1)
 				)
 			)
@@ -4793,7 +4863,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "3b88766b-2464-4cab-9057-4e9f36a1da1d")
+			(uuid "4eaccce2-3837-455d-9590-174cd07fe0dd")
 		)
 		(instances
 			(project "huebris"
@@ -4801,12 +4871,32 @@
 					(reference "TP8")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "TP40")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "TP48")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "TP24")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "TP16")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "TP32")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 118.11 40.64 90)
+		(at 104.14 40.64 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4817,7 +4907,7 @@
 		(fields_autoplaced yes)
 		(uuid "09f79f42-fac1-429e-9fb6-1a37fd56f211")
 		(property "Reference" "JP33"
-			(at 120.65 40.6399 90)
+			(at 106.68 40.6399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4828,7 +4918,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 120.65 41.9099 90)
+			(at 106.68 41.9099 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4840,7 +4930,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 118.11 40.64 0)
+			(at 104.14 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4851,7 +4941,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 40.64 0)
+			(at 111.76 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4862,7 +4952,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 123.19 40.64 0)
+			(at 109.22 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4873,15 +4963,35 @@
 			)
 		)
 		(pin "1"
-			(uuid "7b72f7ef-a568-4035-86b0-60257e4f3745")
+			(uuid "9e8adb8f-7996-4253-8d68-424611aab41b")
 		)
 		(pin "2"
-			(uuid "5956565b-e78f-44f3-bf77-e34400bf6960")
+			(uuid "900f1417-e730-4d04-a92e-be4824fdd9a8")
 		)
 		(instances
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(reference "JP33")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "JP113")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "JP117")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "JP73")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "JP37")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "JP109")
 					(unit 1)
 				)
 			)
@@ -4956,12 +5066,32 @@
 			)
 		)
 		(pin "1"
-			(uuid "795b2fde-5152-435d-9794-0292d4bba4ef")
+			(uuid "e7f88d23-c22a-45b3-a9c2-a76f4ffa4c83")
 		)
 		(instances
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(reference "TP4")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "TP38")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "TP46")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "TP22")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "TP14")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "TP30")
 					(unit 1)
 				)
 			)
@@ -5035,12 +5165,32 @@
 			)
 		)
 		(pin "1"
-			(uuid "e1430fb8-9e49-42c6-9b60-6cb47687653d")
+			(uuid "9e8aecd4-7279-4424-9ad2-02b6135f2053")
 		)
 		(instances
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(reference "#PWR03")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "#PWR050")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "#PWR061")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "#PWR028")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "#PWR017")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -5115,7 +5265,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "5861647c-4738-4cfe-a56a-0f921a2c4ede")
+			(uuid "e728d4d7-e1cc-48a0-9106-8afcc0224a12")
 		)
 		(instances
 			(project "huebris"
@@ -5123,12 +5273,32 @@
 					(reference "TP2")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "TP37")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "TP45")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "TP21")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "TP13")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "TP29")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 88.9 148.59 0)
+		(at 74.93 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5139,7 +5309,7 @@
 		(fields_autoplaced yes)
 		(uuid "19564885-2393-4a0c-ae72-9e86df70c245")
 		(property "Reference" "#PWR07"
-			(at 88.9 154.94 0)
+			(at 74.93 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5150,7 +5320,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 88.9 153.67 0)
+			(at 74.93 153.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5160,7 +5330,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 88.9 148.59 0)
+			(at 74.93 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5171,7 +5341,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 148.59 0)
+			(at 74.93 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5182,7 +5352,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 88.9 148.59 0)
+			(at 74.93 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5193,7 +5363,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "86a03987-32ed-492f-be6c-7277ab672a8a")
+			(uuid "1b398718-3a36-431d-a90a-7aab5bc9cd80")
 		)
 		(instances
 			(project "huebris"
@@ -5201,12 +5371,32 @@
 					(reference "#PWR07")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "#PWR049")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "#PWR060")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "#PWR027")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "#PWR016")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "#PWR038")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 109.22 76.2 180)
+		(at 95.25 76.2 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5217,7 +5407,7 @@
 		(fields_autoplaced yes)
 		(uuid "1d751a30-5e93-456d-87f6-9cb717e214f3")
 		(property "Reference" "R23"
-			(at 111.76 74.9299 0)
+			(at 97.79 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5228,7 +5418,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 111.76 77.4699 0)
+			(at 97.79 77.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5239,7 +5429,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 110.998 76.2 90)
+			(at 97.028 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5250,7 +5440,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 76.2 0)
+			(at 95.25 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5261,7 +5451,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 109.22 76.2 0)
+			(at 95.25 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5272,15 +5462,35 @@
 			)
 		)
 		(pin "1"
-			(uuid "4c7e457f-8ff9-402b-8307-b691932b4614")
+			(uuid "8623e805-e357-4bb5-9042-224025f9eaa6")
 		)
 		(pin "2"
-			(uuid "a80b7db0-51dc-44db-ba84-4ec6060a6050")
+			(uuid "3b14b70e-3e0a-4c73-bebc-9f2560ab98ff")
 		)
 		(instances
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(reference "R23")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "R147")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "R168")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "R89")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "R52")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "R126")
 					(unit 1)
 				)
 			)
@@ -5355,12 +5565,32 @@
 			)
 		)
 		(pin "1"
-			(uuid "51a551cd-11ec-41a7-af54-bfd33c1f6f93")
+			(uuid "2f368898-6cca-4263-9317-c7da7326e336")
 		)
 		(instances
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(reference "TP6")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "TP39")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "TP47")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "TP23")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "TP15")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "TP31")
 					(unit 1)
 				)
 			)
@@ -5433,10 +5663,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "28dfd944-ea4f-4716-bfd3-9fd2e4b63166")
+			(uuid "4ab09356-b489-4d26-b31d-14338ca1525d")
 		)
 		(pin "2"
-			(uuid "ce8e141c-8c43-41f9-819f-51038150642e")
+			(uuid "40673f6f-efc9-4517-b7eb-a6b64a26d550")
 		)
 		(instances
 			(project "huebris"
@@ -5444,12 +5674,32 @@
 					(reference "R35")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "R151")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "R172")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "R93")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "R56")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "R130")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 109.22 140.97 180)
+		(at 95.25 140.97 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5460,7 +5710,7 @@
 		(fields_autoplaced yes)
 		(uuid "2fdbe3b7-088c-4d4d-98ad-b0b9c2956a4a")
 		(property "Reference" "R29"
-			(at 111.76 139.6999 0)
+			(at 97.79 139.6999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5471,7 +5721,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 111.76 142.2399 0)
+			(at 97.79 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5482,7 +5732,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 110.998 140.97 90)
+			(at 97.028 140.97 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5493,7 +5743,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 140.97 0)
+			(at 95.25 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5504,7 +5754,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 109.22 140.97 0)
+			(at 95.25 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5515,15 +5765,35 @@
 			)
 		)
 		(pin "1"
-			(uuid "dae70599-8093-4cef-b55a-7b80519a08cc")
+			(uuid "8df48346-3b94-4e8a-919e-a2bca71e4e54")
 		)
 		(pin "2"
-			(uuid "ee9cc96e-c41b-4e76-b590-a74357f66536")
+			(uuid "f161be10-810a-4dce-aa54-c2ae4818694d")
 		)
 		(instances
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(reference "R29")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "R149")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "R170")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "R91")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "R54")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "R128")
 					(unit 1)
 				)
 			)
@@ -5619,13 +5889,13 @@
 			)
 		)
 		(pin "2"
-			(uuid "133d75e6-c193-4fb6-b998-d7199552fda2")
+			(uuid "9499ead9-6c1c-4ce9-b65d-0fb6b811a886")
 		)
 		(pin "3"
-			(uuid "f1cda1c5-e087-4f77-9ea9-40040129d7ff")
+			(uuid "f5c84d7b-0403-4138-b306-7a5468a2ae8d")
 		)
 		(pin "1"
-			(uuid "2f64ce77-9d13-40f3-85db-daa37798c582")
+			(uuid "140857ee-96d6-4b31-a9ef-56a1560458b1")
 		)
 		(instances
 			(project "huebris"
@@ -5633,12 +5903,32 @@
 					(reference "Q5")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "Q37")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "Q45")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "Q21")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "Q13")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "Q29")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 85.09 35.56 90)
+		(at 71.12 35.56 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5649,7 +5939,7 @@
 		(fields_autoplaced yes)
 		(uuid "38982a41-ecda-4d69-a131-51978ad7426c")
 		(property "Reference" "R18"
-			(at 85.09 29.21 90)
+			(at 71.12 29.21 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5659,7 +5949,7 @@
 			)
 		)
 		(property "Value" "9.1k"
-			(at 85.09 31.75 90)
+			(at 71.12 31.75 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5669,7 +5959,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 85.09 37.338 90)
+			(at 71.12 37.338 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5680,7 +5970,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.09 35.56 0)
+			(at 71.12 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5691,7 +5981,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 85.09 35.56 0)
+			(at 71.12 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5702,10 +5992,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "32b36391-2e5c-4b5a-a0da-de272ef5f50a")
+			(uuid "14205468-185d-4442-8c19-83560e8c0a58")
 		)
 		(pin "2"
-			(uuid "8260b493-cd0d-4da7-8cf6-47708cc049e1")
+			(uuid "4f355194-8e9e-49c0-8133-482e808d37f2")
 		)
 		(instances
 			(project "huebris"
@@ -5713,12 +6003,32 @@
 					(reference "R18")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "R142")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "R163")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "R84")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "R47")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "R121")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "lcsc_imported:2N7002_7002")
-		(at 86.36 76.2 0)
+		(at 72.39 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5729,7 +6039,7 @@
 		(fields_autoplaced yes)
 		(uuid "3a8d9580-0c37-4e69-8143-9041db46d7c5")
 		(property "Reference" "Q2"
-			(at 93.98 74.9299 0)
+			(at 80.01 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5740,7 +6050,7 @@
 			)
 		)
 		(property "Value" "2N7002 7002"
-			(at 93.98 77.4699 0)
+			(at 80.01 77.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5751,7 +6061,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C8545_SOT-23-3_L2_9-W1_3-P1_90-LS2_4-BR"
-			(at 86.36 86.36 0)
+			(at 72.39 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5762,7 +6072,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--2N7002_C8545.pdf"
-			(at 84.074 76.073 0)
+			(at 70.104 76.073 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5773,7 +6083,7 @@
 			)
 		)
 		(property "Description" "2N7002 7002"
-			(at 86.36 76.2 0)
+			(at 72.39 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5784,7 +6094,7 @@
 			)
 		)
 		(property "LCSC" "C8545"
-			(at 86.36 76.2 0)
+			(at 72.39 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5795,7 +6105,7 @@
 			)
 		)
 		(property "Manufacturer" "CJ(江苏长电/长晶)"
-			(at 86.36 76.2 0)
+			(at 72.39 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5806,13 +6116,13 @@
 			)
 		)
 		(pin "2"
-			(uuid "57115f1d-96c0-4ccb-91c1-e2665c97d3ba")
+			(uuid "30bceac8-ab59-4acb-9812-dabcfb276bb8")
 		)
 		(pin "3"
-			(uuid "44d06986-9e47-46b4-b33f-bac2b6d99548")
+			(uuid "5b3568c4-fb25-497d-a3e2-2f0ee6be45e2")
 		)
 		(pin "1"
-			(uuid "da5b1270-797b-45c6-a3f1-ba2c57bbf979")
+			(uuid "6593cfa1-a17b-4581-89c1-b1c3050e65f4")
 		)
 		(instances
 			(project "huebris"
@@ -5820,12 +6130,32 @@
 					(reference "Q2")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "Q34")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "Q42")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "Q18")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "Q10")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "Q26")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 109.22 44.45 180)
+		(at 95.25 44.45 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5836,7 +6166,7 @@
 		(fields_autoplaced yes)
 		(uuid "40c39351-0c50-4eb4-b97c-149b47112a6f")
 		(property "Reference" "R19"
-			(at 111.76 43.1799 0)
+			(at 97.79 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5847,7 +6177,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 111.76 45.7199 0)
+			(at 97.79 45.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5858,7 +6188,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 110.998 44.45 90)
+			(at 97.028 44.45 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5869,7 +6199,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 44.45 0)
+			(at 95.25 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5880,7 +6210,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 109.22 44.45 0)
+			(at 95.25 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5891,10 +6221,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "c448de8d-4d5e-452a-8a67-15f83a8be65c")
+			(uuid "04a672a0-1769-4878-add1-c27fbcd9fd06")
 		)
 		(pin "2"
-			(uuid "f53cda70-b801-48e5-b7a1-9c344393ac6f")
+			(uuid "5d78f863-c760-4193-8866-267cc831100a")
 		)
 		(instances
 			(project "huebris"
@@ -5902,12 +6232,32 @@
 					(reference "R19")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "R146")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "R167")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "R88")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "R51")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "R125")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 82.55 144.78 180)
+		(at 68.58 144.78 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5917,7 +6267,7 @@
 		(dnp no)
 		(uuid "4309ecf7-eb14-4b62-b97a-00533226f1f8")
 		(property "Reference" "R33"
-			(at 77.216 143.51 0)
+			(at 63.246 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5928,7 +6278,7 @@
 			)
 		)
 		(property "Value" "68k"
-			(at 77.216 146.05 0)
+			(at 63.246 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5939,7 +6289,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 84.328 144.78 90)
+			(at 70.358 144.78 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5950,7 +6300,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 144.78 0)
+			(at 68.58 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5961,7 +6311,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 82.55 144.78 0)
+			(at 68.58 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5972,15 +6322,35 @@
 			)
 		)
 		(pin "1"
-			(uuid "8bb905d8-b62a-4818-900b-756337de7a55")
+			(uuid "ca46c3bb-ca0e-4f07-8e95-06130a6e8b05")
 		)
 		(pin "2"
-			(uuid "be27f181-1a60-4262-8692-c08cb39c3b0a")
+			(uuid "101ae795-4fe1-4206-ab7e-56ce33b01d83")
 		)
 		(instances
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(reference "R33")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "R141")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "R162")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "R83")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "R46")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "R120")
 					(unit 1)
 				)
 			)
@@ -6053,12 +6423,32 @@
 			)
 		)
 		(pin "1"
-			(uuid "05ec7d66-a783-4af9-bfc2-9f4d64d92b8c")
+			(uuid "b5853351-8c83-4ab9-bb86-73385a9fbefb")
 		)
 		(instances
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(reference "#PWR010")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "#PWR053")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "#PWR064")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "#PWR031")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "#PWR020")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -6131,7 +6521,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "1a7316b9-1317-46a0-ad7a-7dace0f404f2")
+			(uuid "c0ddbad7-40ef-4bfb-84ed-1163aafdd2aa")
 		)
 		(instances
 			(project "huebris"
@@ -6139,12 +6529,32 @@
 					(reference "#PWR08")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "#PWR051")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "#PWR062")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "#PWR029")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "#PWR018")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "#PWR040")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 88.9 83.82 0)
+		(at 74.93 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6155,7 +6565,7 @@
 		(fields_autoplaced yes)
 		(uuid "48ed740f-0238-44a0-8e72-b43e229458e8")
 		(property "Reference" "#PWR05"
-			(at 88.9 90.17 0)
+			(at 74.93 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6166,7 +6576,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 88.9 88.9 0)
+			(at 74.93 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6176,7 +6586,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 88.9 83.82 0)
+			(at 74.93 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6187,7 +6597,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 83.82 0)
+			(at 74.93 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6198,7 +6608,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 88.9 83.82 0)
+			(at 74.93 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6209,7 +6619,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "9ea3ffd0-d1b4-49ea-b762-8991fe47abf6")
+			(uuid "6de5de92-a811-45fa-8367-91f085c7a72a")
 		)
 		(instances
 			(project "huebris"
@@ -6217,12 +6627,32 @@
 					(reference "#PWR05")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "#PWR047")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "#PWR058")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "#PWR025")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "#PWR014")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "#PWR036")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 88.9 52.07 0)
+		(at 74.93 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6233,7 +6663,7 @@
 		(fields_autoplaced yes)
 		(uuid "48fbd1e6-ba05-4e0b-afae-102a4807189f")
 		(property "Reference" "#PWR02"
-			(at 88.9 58.42 0)
+			(at 74.93 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6244,7 +6674,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 88.9 57.15 0)
+			(at 74.93 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6254,7 +6684,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 88.9 52.07 0)
+			(at 74.93 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6265,7 +6695,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 52.07 0)
+			(at 74.93 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6276,7 +6706,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 88.9 52.07 0)
+			(at 74.93 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6287,7 +6717,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "9cfd2e99-4f00-4843-afbe-eba8bc09cfa9")
+			(uuid "f8033dba-4c97-4d59-9150-2c4464357996")
 		)
 		(instances
 			(project "huebris"
@@ -6295,12 +6725,32 @@
 					(reference "#PWR02")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "#PWR046")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "#PWR057")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "#PWR024")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "#PWR013")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "#PWR035")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 52.07 53.34 0)
+		(at 38.1 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6311,7 +6761,7 @@
 		(fields_autoplaced yes)
 		(uuid "4a07be8d-1f4d-438c-ae4b-3b4d443d1a0b")
 		(property "Reference" "#PWR04"
-			(at 52.07 59.69 0)
+			(at 38.1 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6322,7 +6772,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 52.07 58.42 0)
+			(at 38.1 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6332,7 +6782,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 52.07 53.34 0)
+			(at 38.1 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6343,7 +6793,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52.07 53.34 0)
+			(at 38.1 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6354,7 +6804,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 52.07 53.34 0)
+			(at 38.1 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6365,7 +6815,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "099126c3-6843-4977-990c-0f10d2802d64")
+			(uuid "dbd8e8d1-9ce6-421d-9760-f7d0f884ed8f")
 		)
 		(instances
 			(project "huebris"
@@ -6373,12 +6823,32 @@
 					(reference "#PWR04")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "#PWR045")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "#PWR056")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "#PWR023")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "#PWR012")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "#PWR034")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 118.11 137.16 90)
+		(at 104.14 137.16 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6389,7 +6859,7 @@
 		(fields_autoplaced yes)
 		(uuid "521daa60-35fe-40ca-9505-e390f3376df6")
 		(property "Reference" "JP36"
-			(at 120.65 137.1599 90)
+			(at 106.68 137.1599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6400,7 +6870,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 120.65 138.4299 90)
+			(at 106.68 138.4299 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6412,7 +6882,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 118.11 137.16 0)
+			(at 104.14 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6423,7 +6893,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 137.16 0)
+			(at 111.76 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6434,7 +6904,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 123.19 137.16 0)
+			(at 109.22 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6445,10 +6915,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "aeb53d8c-771d-4552-b868-75871b0dcee9")
+			(uuid "9e41d9c1-6d81-45cd-a3ef-44d7f40f2a5b")
 		)
 		(pin "2"
-			(uuid "528d7b7a-0d87-4f11-bf58-f42fd943abdd")
+			(uuid "76f4a5cf-9d16-43bb-b9b4-687b46aebcc0")
 		)
 		(instances
 			(project "huebris"
@@ -6456,12 +6926,32 @@
 					(reference "JP36")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "JP116")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "JP120")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "JP76")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "JP40")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "JP112")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "lcsc_imported:2N7002_7002")
-		(at 86.36 140.97 0)
+		(at 72.39 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6472,7 +6962,7 @@
 		(fields_autoplaced yes)
 		(uuid "587c594a-1a32-48c6-a6eb-0e827e09636f")
 		(property "Reference" "Q4"
-			(at 93.98 139.6999 0)
+			(at 80.01 139.6999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6483,7 +6973,7 @@
 			)
 		)
 		(property "Value" "2N7002 7002"
-			(at 93.98 142.2399 0)
+			(at 80.01 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6494,7 +6984,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C8545_SOT-23-3_L2_9-W1_3-P1_90-LS2_4-BR"
-			(at 86.36 151.13 0)
+			(at 72.39 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6505,7 +6995,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--2N7002_C8545.pdf"
-			(at 84.074 140.843 0)
+			(at 70.104 140.843 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6516,7 +7006,7 @@
 			)
 		)
 		(property "Description" "2N7002 7002"
-			(at 86.36 140.97 0)
+			(at 72.39 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6527,7 +7017,7 @@
 			)
 		)
 		(property "LCSC" "C8545"
-			(at 86.36 140.97 0)
+			(at 72.39 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6538,7 +7028,7 @@
 			)
 		)
 		(property "Manufacturer" "CJ(江苏长电/长晶)"
-			(at 86.36 140.97 0)
+			(at 72.39 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6549,13 +7039,13 @@
 			)
 		)
 		(pin "2"
-			(uuid "25be7ca4-01a9-4952-bee1-9cac7f714925")
+			(uuid "49f8712d-6adb-4fc3-95f6-ee7342e43548")
 		)
 		(pin "3"
-			(uuid "9d2c855b-5078-437f-852a-52185777ab5e")
+			(uuid "3bfac43f-37b6-447f-b13d-45d270d36ad9")
 		)
 		(pin "1"
-			(uuid "49f6056f-86db-4ec1-a3f6-1e003618cd00")
+			(uuid "d9c82b6d-76c5-4847-ac0a-e9005232d2be")
 		)
 		(instances
 			(project "huebris"
@@ -6563,12 +7053,32 @@
 					(reference "Q4")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "Q36")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "Q44")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "Q20")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "Q12")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "Q28")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 52.07 49.53 0)
+		(at 38.1 49.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6579,7 +7089,7 @@
 		(fields_autoplaced yes)
 		(uuid "5f86cbac-beae-4742-afe6-25917c77bcba")
 		(property "Reference" "C17"
-			(at 55.88 48.2599 0)
+			(at 41.91 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6590,7 +7100,7 @@
 			)
 		)
 		(property "Value" "22uF"
-			(at 55.88 50.7999 0)
+			(at 41.91 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6601,7 +7111,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 53.0352 53.34 0)
+			(at 39.0652 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6612,7 +7122,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52.07 49.53 0)
+			(at 38.1 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6623,7 +7133,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 52.07 49.53 0)
+			(at 38.1 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6634,15 +7144,35 @@
 			)
 		)
 		(pin "1"
-			(uuid "e6e0c751-97fc-4d17-9fc5-86546a8012f6")
+			(uuid "45e4e4b8-3c94-4379-857c-9c90b9661769")
 		)
 		(pin "2"
-			(uuid "7390cc58-57d8-44ec-9efd-170bf74e8193")
+			(uuid "56043d40-1189-4507-b9a4-380c0e0cdc8d")
 		)
 		(instances
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(reference "C17")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "C69")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "C74")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "C43")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "C22")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "C64")
 					(unit 1)
 				)
 			)
@@ -6738,13 +7268,13 @@
 			)
 		)
 		(pin "2"
-			(uuid "b8e49399-43bf-4f7f-9f24-2b8e7a51e618")
+			(uuid "8d41555f-0d58-43b0-a17b-20328b3e0010")
 		)
 		(pin "3"
-			(uuid "3a827592-255e-4b3f-8c2c-7080b800027b")
+			(uuid "0f04afaf-11e1-401e-b49a-9b85ac2c023f")
 		)
 		(pin "1"
-			(uuid "624a23ed-da95-48a4-b69e-a2cc15f81e73")
+			(uuid "a6c36185-a866-4508-8a9e-7836d168c13f")
 		)
 		(instances
 			(project "huebris"
@@ -6752,12 +7282,32 @@
 					(reference "Q8")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "Q40")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "Q48")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "Q24")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "Q16")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "Q32")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 82.55 80.01 180)
+		(at 68.58 80.01 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6767,7 +7317,7 @@
 		(dnp no)
 		(uuid "63be6077-527d-4c1a-a61d-e05cbc86e9a9")
 		(property "Reference" "R31"
-			(at 77.216 78.74 0)
+			(at 63.246 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6778,7 +7328,7 @@
 			)
 		)
 		(property "Value" "68k"
-			(at 77.216 81.28 0)
+			(at 63.246 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6789,7 +7339,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 84.328 80.01 90)
+			(at 70.358 80.01 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6800,7 +7350,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 80.01 0)
+			(at 68.58 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6811,7 +7361,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 82.55 80.01 0)
+			(at 68.58 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6822,10 +7372,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "a0851c7c-0273-4c66-8691-86d4ed8a603e")
+			(uuid "ac7fca75-b6e2-466e-8005-af85c8110ebf")
 		)
 		(pin "2"
-			(uuid "e05bd68e-6bbc-4947-89cd-978914fc6cf0")
+			(uuid "6868b3d1-b2c7-42a2-9a30-ab9fc46ba028")
 		)
 		(instances
 			(project "huebris"
@@ -6833,12 +7383,32 @@
 					(reference "R31")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "R139")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "R160")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "R81")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "R44")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "R118")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 77.47 44.45 90)
+		(at 63.5 44.45 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6848,7 +7418,7 @@
 		(dnp no)
 		(uuid "6f509fc2-d03c-4f4e-9d74-a1adc0ed8fa7")
 		(property "Reference" "R20"
-			(at 78.74 39.116 0)
+			(at 64.77 39.116 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6859,7 +7429,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 76.2 39.116 0)
+			(at 62.23 39.116 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6870,7 +7440,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 77.47 46.228 90)
+			(at 63.5 46.228 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6881,7 +7451,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 44.45 0)
+			(at 63.5 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6892,7 +7462,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 77.47 44.45 0)
+			(at 63.5 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6903,10 +7473,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "669c221f-b7be-4fa2-b9cf-7884ad4a989f")
+			(uuid "27c5a7aa-39bc-4933-be1e-c32200e3cdf2")
 		)
 		(pin "2"
-			(uuid "538c11b2-df57-406d-b6b4-36b710b6a1ad")
+			(uuid "ef079e52-bc07-4ed8-b0d5-6f1f7da932f9")
 		)
 		(instances
 			(project "huebris"
@@ -6914,12 +7484,32 @@
 					(reference "R20")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "R134")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "R155")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "R76")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "R39")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "R113")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 82.55 111.76 180)
+		(at 68.58 111.76 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6929,7 +7519,7 @@
 		(dnp no)
 		(uuid "7366fad6-5ba0-4d7b-84ab-9063a9ca30be")
 		(property "Reference" "R32"
-			(at 77.216 110.49 0)
+			(at 63.246 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6940,7 +7530,7 @@
 			)
 		)
 		(property "Value" "68k"
-			(at 77.216 113.03 0)
+			(at 63.246 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6951,7 +7541,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 84.328 111.76 90)
+			(at 70.358 111.76 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6962,7 +7552,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 111.76 0)
+			(at 68.58 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6973,7 +7563,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 82.55 111.76 0)
+			(at 68.58 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6984,15 +7574,35 @@
 			)
 		)
 		(pin "1"
-			(uuid "17c55fa2-9448-47a8-aa80-363b1f30f76a")
+			(uuid "f42c9851-066b-447a-9fac-d0a9a3273ac8")
 		)
 		(pin "2"
-			(uuid "ba691419-568a-4d42-8c6b-b68093bc8f65")
+			(uuid "81e381a4-58be-4b00-83d7-6d8a2b005ae8")
 		)
 		(instances
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(reference "R32")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "R140")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "R161")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "R82")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "R45")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "R119")
 					(unit 1)
 				)
 			)
@@ -7116,13 +7726,13 @@
 			(uuid "08b76fc2-c880-4659-b4af-2d45525cccc7")
 		)
 		(pin "12"
-			(uuid "b5e05c37-837f-482a-a1fe-10f1744625a1")
+			(uuid "b32a9a3d-fda1-456a-b035-fd76f042a2b3")
 		)
 		(pin "14"
-			(uuid "bdd91505-5751-42ce-a31d-495471a10250")
+			(uuid "eba121db-a187-447d-a8ce-88d78134e937")
 		)
 		(pin "13"
-			(uuid "ac9ef64b-a536-4f89-ab10-6c7577c6443a")
+			(uuid "1881c7b9-6a87-45e3-8381-8b64542ce96f")
 		)
 		(pin "6"
 			(uuid "ce748802-053c-48e8-b75e-42dd449056fa")
@@ -7131,6 +7741,26 @@
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(reference "U2")
+					(unit 4)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "U10")
+					(unit 4)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "U12")
+					(unit 4)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "U6")
+					(unit 4)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "U4")
+					(unit 4)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "U8")
 					(unit 4)
 				)
 			)
@@ -7203,10 +7833,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "12d85dde-3bd0-4bd6-aadf-6092d4a4ab2b")
+			(uuid "a64bba54-6f56-4cdc-be85-6222891ef0c8")
 		)
 		(pin "2"
-			(uuid "51373221-9dc4-47fa-8fca-94f3e264c937")
+			(uuid "a9782f65-5e0d-4c3c-beed-ee5d6a94e8dc")
 		)
 		(instances
 			(project "huebris"
@@ -7214,12 +7844,32 @@
 					(reference "R34")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "R150")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "R171")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "R92")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "R55")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "R129")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 118.11 104.14 90)
+		(at 104.14 104.14 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7230,7 +7880,7 @@
 		(fields_autoplaced yes)
 		(uuid "82d0a9eb-f222-4f2a-9610-764da5b139d5")
 		(property "Reference" "JP35"
-			(at 120.65 104.1399 90)
+			(at 106.68 104.1399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7241,7 +7891,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 120.65 105.4099 90)
+			(at 106.68 105.4099 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7253,7 +7903,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 118.11 104.14 0)
+			(at 104.14 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7264,7 +7914,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 104.14 0)
+			(at 111.76 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7275,7 +7925,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 123.19 104.14 0)
+			(at 109.22 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7286,10 +7936,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "3ec583d3-c7c5-4d46-9c98-183b679350fd")
+			(uuid "e408427e-303d-49ff-9a8e-128979a70d2e")
 		)
 		(pin "2"
-			(uuid "363a5267-6d52-45ea-8994-e606ad1ee9d1")
+			(uuid "73a3f162-b8b2-4aa1-afdd-6c0d3f11e675")
 		)
 		(instances
 			(project "huebris"
@@ -7297,12 +7947,32 @@
 					(reference "JP35")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "JP115")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "JP119")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "JP75")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "JP39")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "JP111")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 118.11 113.03 0)
+		(at 104.14 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7313,7 +7983,7 @@
 		(fields_autoplaced yes)
 		(uuid "8375d87f-39ba-4328-b338-254a8ed33d93")
 		(property "Reference" "C20"
-			(at 121.92 111.7599 0)
+			(at 107.95 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7324,7 +7994,7 @@
 			)
 		)
 		(property "Value" "2.2nF"
-			(at 121.92 114.2999 0)
+			(at 107.95 114.2999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7335,7 +8005,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 119.0752 116.84 0)
+			(at 105.1052 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7346,7 +8016,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 118.11 113.03 0)
+			(at 104.14 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7357,7 +8027,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 118.11 113.03 0)
+			(at 104.14 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7368,10 +8038,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "b73f898e-cab8-40f9-83bc-5b472a4a099b")
+			(uuid "75a4b553-847c-4d60-9679-9e3dbfda35b1")
 		)
 		(pin "2"
-			(uuid "039affe6-ff59-4e20-a1a4-d372491e6d17")
+			(uuid "ea4ba59f-0aaa-4756-a2c8-ea4cbf3404d6")
 		)
 		(instances
 			(project "huebris"
@@ -7379,12 +8049,32 @@
 					(reference "C20")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "C72")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "C77")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "C46")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "C25")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "C67")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 85.09 99.06 90)
+		(at 71.12 99.06 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7395,7 +8085,7 @@
 		(fields_autoplaced yes)
 		(uuid "8403e1fc-863d-46de-8635-2d5050c250c4")
 		(property "Reference" "R25"
-			(at 85.09 92.71 90)
+			(at 71.12 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7405,7 +8095,7 @@
 			)
 		)
 		(property "Value" "9.1k"
-			(at 85.09 95.25 90)
+			(at 71.12 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7415,7 +8105,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 85.09 100.838 90)
+			(at 71.12 100.838 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7426,7 +8116,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.09 99.06 0)
+			(at 71.12 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7437,7 +8127,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 85.09 99.06 0)
+			(at 71.12 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7448,10 +8138,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "fe54b937-48dd-4f07-8442-21281a2c4b60")
+			(uuid "2413fc49-0338-46ab-b10d-f6dabda94d52")
 		)
 		(pin "2"
-			(uuid "8c30b2f9-5c0d-48c1-bd74-24bf92e4b413")
+			(uuid "453d36d3-d36b-4c1d-bcf7-ff8f93f68cda")
 		)
 		(instances
 			(project "huebris"
@@ -7459,12 +8149,32 @@
 					(reference "R25")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "R144")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "R165")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "R86")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "R49")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "R123")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 118.11 72.39 90)
+		(at 104.14 72.39 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7475,7 +8185,7 @@
 		(fields_autoplaced yes)
 		(uuid "94086f71-e972-4db5-9aeb-3f6eaf4236c3")
 		(property "Reference" "JP34"
-			(at 120.65 72.3899 90)
+			(at 106.68 72.3899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7486,7 +8196,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 120.65 73.6599 90)
+			(at 106.68 73.6599 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7498,7 +8208,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 118.11 72.39 0)
+			(at 104.14 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7509,7 +8219,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 72.39 0)
+			(at 111.76 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7520,7 +8230,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 123.19 72.39 0)
+			(at 109.22 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7531,15 +8241,35 @@
 			)
 		)
 		(pin "1"
-			(uuid "2c669bf1-4372-40f4-bf30-605cc07f252b")
+			(uuid "3cc857b5-ed8b-4007-92ec-5a18ded746ca")
 		)
 		(pin "2"
-			(uuid "24ff27c4-8b75-4a48-bbbf-42e5239b5b78")
+			(uuid "c9a52d75-224f-4ef8-a9ca-4bdfcf6c1f0a")
 		)
 		(instances
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(reference "JP34")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "JP114")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "JP118")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "JP74")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "JP38")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "JP110")
 					(unit 1)
 				)
 			)
@@ -7612,7 +8342,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "f3e4d4bd-0921-4a89-99e5-e866f0c20474")
+			(uuid "ea592130-494c-44f0-86e2-165841a33646")
 		)
 		(instances
 			(project "huebris"
@@ -7620,12 +8350,32 @@
 					(reference "#PWR011")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "#PWR054")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "#PWR065")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "#PWR032")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "#PWR021")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "#PWR043")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 118.11 49.53 0)
+		(at 104.14 49.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7636,7 +8386,7 @@
 		(fields_autoplaced yes)
 		(uuid "97f5f335-b388-4025-a8fa-a076e053624d")
 		(property "Reference" "C18"
-			(at 121.92 48.2599 0)
+			(at 107.95 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7647,7 +8397,7 @@
 			)
 		)
 		(property "Value" "2.2nF"
-			(at 121.92 50.7999 0)
+			(at 107.95 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7658,7 +8408,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 119.0752 53.34 0)
+			(at 105.1052 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7669,7 +8419,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 118.11 49.53 0)
+			(at 104.14 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7680,7 +8430,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 118.11 49.53 0)
+			(at 104.14 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7691,15 +8441,35 @@
 			)
 		)
 		(pin "1"
-			(uuid "deac8ec9-a759-45b8-8f72-7ab05896ced1")
+			(uuid "c0121b76-362c-44a1-af83-3364863da29d")
 		)
 		(pin "2"
-			(uuid "1874b2e0-4b3b-4cc1-b285-f7de9119393b")
+			(uuid "a71d1619-8745-4a42-ac5e-4aaa85a21a94")
 		)
 		(instances
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(reference "C18")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "C70")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "C75")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "C44")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "C23")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "C65")
 					(unit 1)
 				)
 			)
@@ -7774,12 +8544,32 @@
 			)
 		)
 		(pin "1"
-			(uuid "31846503-7f54-4db6-8aa9-a9a2f00f30e0")
+			(uuid "b318906b-3c74-4fc2-9ccf-aa25c70427a4")
 		)
 		(instances
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(reference "TP1")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "TP33")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "TP41")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "TP17")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "TP9")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "TP25")
 					(unit 1)
 				)
 			)
@@ -7885,10 +8675,10 @@
 			(uuid "d091c4d1-f3ee-4ac8-94bd-d44d230f6169")
 		)
 		(pin "7"
-			(uuid "2ebf6659-1c1f-488b-bf30-d9fa2bfcfb6d")
+			(uuid "a5798247-2253-4695-a401-d20ecd9a9466")
 		)
 		(pin "5"
-			(uuid "8d3fffba-8270-4c65-b993-0f34586130b0")
+			(uuid "f38baf65-6edd-47d5-bb7e-5c35c1a5cea1")
 		)
 		(pin "9"
 			(uuid "f9bdf106-3519-45d6-8b54-0ed33cedf2cc")
@@ -7912,7 +8702,7 @@
 			(uuid "ac9ef64b-a536-4f89-ab10-6c7577c6443b")
 		)
 		(pin "6"
-			(uuid "ce748802-053c-48e8-b75e-42dd449056fb")
+			(uuid "a7659d55-00cc-425f-8cc5-5f0eab5ddb08")
 		)
 		(instances
 			(project "huebris"
@@ -7920,12 +8710,32 @@
 					(reference "U2")
 					(unit 2)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "U10")
+					(unit 2)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "U12")
+					(unit 2)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "U6")
+					(unit 2)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "U4")
+					(unit 2)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "U8")
+					(unit 2)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 40.64 41.91 90)
+		(at 26.67 41.91 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7936,7 +8746,7 @@
 		(fields_autoplaced yes)
 		(uuid "abccbba6-12f3-4cca-b80c-f258f1054c41")
 		(property "Reference" "R17"
-			(at 40.64 35.56 90)
+			(at 26.67 35.56 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7946,7 +8756,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 40.64 38.1 90)
+			(at 26.67 38.1 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7956,7 +8766,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 40.64 43.688 90)
+			(at 26.67 43.688 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7967,7 +8777,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 41.91 0)
+			(at 26.67 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7978,7 +8788,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 40.64 41.91 0)
+			(at 26.67 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7989,10 +8799,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "c1a097ec-1cd2-4ec5-be7b-108f663f5430")
+			(uuid "23bb84e8-2c3f-472b-9e21-5a0e34c79531")
 		)
 		(pin "2"
-			(uuid "aae32285-1bf5-478c-8cdd-6728d00242d5")
+			(uuid "ac5b10b8-afbe-4237-adbb-0f1999f5ed5a")
 		)
 		(instances
 			(project "huebris"
@@ -8000,12 +8810,32 @@
 					(reference "R17")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "R133")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "R154")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "R75")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "R38")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "R112")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 118.11 146.05 0)
+		(at 104.14 146.05 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8016,7 +8846,7 @@
 		(fields_autoplaced yes)
 		(uuid "b2e608e0-1d79-44e3-bafe-57efe6a6773e")
 		(property "Reference" "C21"
-			(at 121.92 144.7799 0)
+			(at 107.95 144.7799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8027,7 +8857,7 @@
 			)
 		)
 		(property "Value" "2.2nF"
-			(at 121.92 147.3199 0)
+			(at 107.95 147.3199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8038,7 +8868,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 119.0752 149.86 0)
+			(at 105.1052 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8049,7 +8879,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 118.11 146.05 0)
+			(at 104.14 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8060,7 +8890,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 118.11 146.05 0)
+			(at 104.14 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8071,10 +8901,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "44feeef8-5d19-42b3-99c1-6a2798834442")
+			(uuid "801b96d7-abef-4c35-98ac-f65f1a1ca238")
 		)
 		(pin "2"
-			(uuid "d99236af-2dd9-4a0e-a843-b2579ab5efd4")
+			(uuid "57651f3c-3ff7-4471-8960-bed77389f47f")
 		)
 		(instances
 			(project "huebris"
@@ -8082,12 +8912,32 @@
 					(reference "C21")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "C73")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "C78")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "C47")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "C26")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "C68")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 77.47 107.95 90)
+		(at 63.5 107.95 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8097,7 +8947,7 @@
 		(dnp no)
 		(uuid "b71ad664-0b09-49e7-8be0-80855934faea")
 		(property "Reference" "R24"
-			(at 78.74 102.616 0)
+			(at 64.77 102.616 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8108,7 +8958,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 76.2 102.616 0)
+			(at 62.23 102.616 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8119,7 +8969,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 77.47 109.728 90)
+			(at 63.5 109.728 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8130,7 +8980,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 107.95 0)
+			(at 63.5 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8141,7 +8991,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 77.47 107.95 0)
+			(at 63.5 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8152,15 +9002,35 @@
 			)
 		)
 		(pin "1"
-			(uuid "38cc8db3-2a4a-4163-b85a-338ba6866b3a")
+			(uuid "f3886e38-0558-44d1-b0e1-f540f1cbb6bd")
 		)
 		(pin "2"
-			(uuid "a9b356b8-d1c8-4638-9d7b-ed2111356b00")
+			(uuid "3f2b531d-861c-48d6-b48e-49649bc7103f")
 		)
 		(instances
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(reference "R24")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "R136")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "R157")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "R78")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "R41")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "R115")
 					(unit 1)
 				)
 			)
@@ -8234,7 +9104,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "873891c5-0e67-4fae-817e-d4a1b0a851a4")
+			(uuid "e8fc74e3-24a3-412e-afb6-168395a36cbe")
 		)
 		(instances
 			(project "huebris"
@@ -8242,12 +9112,32 @@
 					(reference "#PWR01")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "#PWR055")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "#PWR066")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "#PWR033")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "#PWR022")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "#PWR044")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 85.09 132.08 90)
+		(at 71.12 132.08 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8258,7 +9148,7 @@
 		(fields_autoplaced yes)
 		(uuid "c2273645-77a0-4a9a-8a72-d94d4aede62c")
 		(property "Reference" "R28"
-			(at 85.09 125.73 90)
+			(at 71.12 125.73 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8268,7 +9158,7 @@
 			)
 		)
 		(property "Value" "9.1k"
-			(at 85.09 128.27 90)
+			(at 71.12 128.27 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8278,7 +9168,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 85.09 133.858 90)
+			(at 71.12 133.858 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8289,7 +9179,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.09 132.08 0)
+			(at 71.12 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8300,7 +9190,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 85.09 132.08 0)
+			(at 71.12 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8311,15 +9201,35 @@
 			)
 		)
 		(pin "1"
-			(uuid "460bd96c-4c18-40fe-ab64-90c6b2c870ca")
+			(uuid "0bc971c2-d51a-444f-a925-b54405f9da27")
 		)
 		(pin "2"
-			(uuid "108af206-5552-44e5-9f07-a6a457aa3f7d")
+			(uuid "1db8c5ab-4bfe-40a9-8527-9da11aa84d2e")
 		)
 		(instances
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(reference "R28")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "R145")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "R166")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "R87")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "R50")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "R124")
 					(unit 1)
 				)
 			)
@@ -8392,15 +9302,35 @@
 			)
 		)
 		(pin "1"
-			(uuid "46e8a020-206e-42eb-8974-9031e27b65d9")
+			(uuid "af34806f-4d5d-4237-9b93-d8327eaab217")
 		)
 		(pin "2"
-			(uuid "6ee5614e-ba98-458d-bb10-8770622c5d56")
+			(uuid "c02a99ae-e85f-48e7-9c88-2c7f7d319b28")
 		)
 		(instances
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(reference "R36")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "R152")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "R173")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "R94")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "R57")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "R131")
 					(unit 1)
 				)
 			)
@@ -8473,15 +9403,35 @@
 			)
 		)
 		(pin "1"
-			(uuid "eeb9e3a2-7451-436f-b40d-23b6d948f88f")
+			(uuid "a43ff1bf-67e4-41ae-836c-85253a3394b1")
 		)
 		(pin "2"
-			(uuid "606582c2-245a-4fb7-b56b-b6b39ffb9be6")
+			(uuid "1a2f9d56-be45-41eb-9bd0-bd15f86c5444")
 		)
 		(instances
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(reference "R37")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "R153")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "R174")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "R95")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "R58")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "R132")
 					(unit 1)
 				)
 			)
@@ -8556,12 +9506,32 @@
 			)
 		)
 		(pin "1"
-			(uuid "0a696079-9c8b-4bd1-a86c-818c4bf547fa")
+			(uuid "ae1526e3-6432-495d-be68-8ca2d8d87ec4")
 		)
 		(instances
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(reference "TP7")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "TP36")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "TP44")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "TP20")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "TP12")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "TP28")
 					(unit 1)
 				)
 			)
@@ -8657,13 +9627,13 @@
 			)
 		)
 		(pin "2"
-			(uuid "1128dc7c-d9c8-43dc-8173-9e5075869caa")
+			(uuid "e095d9a0-6895-4408-abbd-f6597a09f9f8")
 		)
 		(pin "3"
-			(uuid "08c87f8d-92ff-496d-8c98-1200d525b33f")
+			(uuid "2d4d03a9-71f1-47fe-9e0f-aa44278d4d21")
 		)
 		(pin "1"
-			(uuid "c7cdf0d8-6312-480b-b371-376187f9d138")
+			(uuid "0f9fd4c7-f395-4bec-b1dc-852a169a6056")
 		)
 		(instances
 			(project "huebris"
@@ -8671,12 +9641,32 @@
 					(reference "Q6")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "Q38")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "Q46")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "Q22")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "Q14")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "Q30")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 88.9 115.57 0)
+		(at 74.93 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8687,7 +9677,7 @@
 		(fields_autoplaced yes)
 		(uuid "d2a74e3b-97aa-4453-baff-ae3aad63631a")
 		(property "Reference" "#PWR06"
-			(at 88.9 121.92 0)
+			(at 74.93 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8698,7 +9688,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 88.9 120.65 0)
+			(at 74.93 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8708,7 +9698,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 88.9 115.57 0)
+			(at 74.93 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8719,7 +9709,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 115.57 0)
+			(at 74.93 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8730,7 +9720,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 88.9 115.57 0)
+			(at 74.93 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8741,12 +9731,32 @@
 			)
 		)
 		(pin "1"
-			(uuid "a374bf65-45a4-4854-b6c1-10479638e095")
+			(uuid "2e81cce3-19bf-4af6-9690-0a95b359e3bf")
 		)
 		(instances
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(reference "#PWR06")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "#PWR048")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "#PWR059")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "#PWR026")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "#PWR015")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -8846,13 +9856,13 @@
 			(uuid "0934ed67-f2c6-43bd-b9d3-d7b6f1a2e13c")
 		)
 		(pin "1"
-			(uuid "781d64b2-b854-4d70-9289-3f9020c3d2ee")
+			(uuid "510ce4bb-67c0-4ecd-b473-40c73584987a")
 		)
 		(pin "13"
 			(uuid "23c267fa-2a4f-46c7-8264-98972f22e332")
 		)
 		(pin "2"
-			(uuid "8307c96f-4323-47c0-8759-dd4597bca118")
+			(uuid "f9c0d43f-3e8f-46c5-9b8a-629dd3fc23cd")
 		)
 		(pin "5"
 			(uuid "1961c029-ea2f-4ea9-bfa5-61edd762f9c8")
@@ -8864,13 +9874,13 @@
 			(uuid "461197c8-b00f-4322-9599-b1798fea77c6")
 		)
 		(pin "4"
-			(uuid "f33cb5bd-3d59-4d8e-9931-d389e5ff64d7")
+			(uuid "e14f9c51-c6f9-43c9-8e14-0995ebdd2d17")
 		)
 		(pin "12"
 			(uuid "d9cdd76b-d474-4c01-aacc-fa144ca1b5f2")
 		)
 		(pin "11"
-			(uuid "7543c8bc-8535-4869-89c7-6f01d74f89a7")
+			(uuid "8a02ff0a-8659-48cd-a880-546869680ea8")
 		)
 		(pin "6"
 			(uuid "ce045db1-7db0-4e8b-970d-c1b7d12ec963")
@@ -8879,7 +9889,7 @@
 			(uuid "8747212b-0ee4-4088-9071-c7410fd58810")
 		)
 		(pin "3"
-			(uuid "1e8574b8-7831-40dc-94f5-9b80d104e141")
+			(uuid "e3183db0-2ff3-4a5a-9526-1811f7ac7343")
 		)
 		(instances
 			(project "huebris"
@@ -8887,12 +9897,32 @@
 					(reference "U2")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "U10")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "U12")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "U6")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "U4")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "U8")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 85.09 67.31 90)
+		(at 71.12 67.31 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8903,7 +9933,7 @@
 		(fields_autoplaced yes)
 		(uuid "d9d9351a-ad5c-4fcc-b4f9-16525238de3b")
 		(property "Reference" "R22"
-			(at 85.09 60.96 90)
+			(at 71.12 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8913,7 +9943,7 @@
 			)
 		)
 		(property "Value" "9.1k"
-			(at 85.09 63.5 90)
+			(at 71.12 63.5 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8923,7 +9953,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 85.09 69.088 90)
+			(at 71.12 69.088 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8934,7 +9964,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.09 67.31 0)
+			(at 71.12 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8945,7 +9975,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 85.09 67.31 0)
+			(at 71.12 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8956,10 +9986,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "bc05480b-894c-42fa-990e-bd07146c0238")
+			(uuid "4f131c0d-6fc1-4b5a-84d3-7a64fccddfc8")
 		)
 		(pin "2"
-			(uuid "b7c91bf2-1fe8-46cd-a8d0-ee2522be78ac")
+			(uuid "1d65460d-f36b-4106-8181-c9ce7c51c1c8")
 		)
 		(instances
 			(project "huebris"
@@ -8967,12 +9997,32 @@
 					(reference "R22")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "R143")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "R164")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "R85")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "R48")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "R122")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "lcsc_imported:2N7002_7002")
-		(at 86.36 44.45 0)
+		(at 72.39 44.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8983,7 +10033,7 @@
 		(fields_autoplaced yes)
 		(uuid "e1e09455-073b-48fc-a46a-77efbbea36fe")
 		(property "Reference" "Q1"
-			(at 93.98 43.1799 0)
+			(at 80.01 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8994,7 +10044,7 @@
 			)
 		)
 		(property "Value" "2N7002 7002"
-			(at 93.98 45.7199 0)
+			(at 80.01 45.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9005,7 +10055,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C8545_SOT-23-3_L2_9-W1_3-P1_90-LS2_4-BR"
-			(at 86.36 54.61 0)
+			(at 72.39 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9016,7 +10066,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--2N7002_C8545.pdf"
-			(at 84.074 44.323 0)
+			(at 70.104 44.323 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9027,7 +10077,7 @@
 			)
 		)
 		(property "Description" "2N7002 7002"
-			(at 86.36 44.45 0)
+			(at 72.39 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9038,7 +10088,7 @@
 			)
 		)
 		(property "LCSC" "C8545"
-			(at 86.36 44.45 0)
+			(at 72.39 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9049,7 +10099,7 @@
 			)
 		)
 		(property "Manufacturer" "CJ(江苏长电/长晶)"
-			(at 86.36 44.45 0)
+			(at 72.39 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9060,18 +10110,38 @@
 			)
 		)
 		(pin "2"
-			(uuid "e63efde7-c94d-43ab-8ebf-1bac63ee9646")
+			(uuid "3ab9c68e-f37b-4793-9858-a8653d7a5b95")
 		)
 		(pin "3"
-			(uuid "8686bed7-179f-479e-83eb-c684e4029c60")
+			(uuid "c18cf415-1447-4e26-998d-3d9f76dd56c2")
 		)
 		(pin "1"
-			(uuid "cbcbce2e-4621-4439-99da-77d12bdb042a")
+			(uuid "c8d001be-af6d-42b7-a6a8-9c88165564f4")
 		)
 		(instances
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(reference "Q1")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "Q33")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "Q41")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "Q17")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "Q9")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "Q25")
 					(unit 1)
 				)
 			)
@@ -9146,12 +10216,32 @@
 			)
 		)
 		(pin "1"
-			(uuid "31e26f29-712a-4b4a-9191-2349f52fb332")
+			(uuid "f87e9918-2380-4732-af31-924cab96f26a")
 		)
 		(instances
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(reference "TP5")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "TP35")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "TP43")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "TP19")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "TP11")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "TP27")
 					(unit 1)
 				)
 			)
@@ -9263,16 +10353,16 @@
 			(uuid "8d3fffba-8270-4c65-b993-0f34586130b1")
 		)
 		(pin "9"
-			(uuid "f9bdf106-3519-45d6-8b54-0ed33cedf2cd")
+			(uuid "779e7d02-8485-4a73-b350-586299ec4dcd")
 		)
 		(pin "11"
 			(uuid "b021d37b-66df-447c-9ab0-f1b4893e68cf")
 		)
 		(pin "10"
-			(uuid "28244f7f-4388-45f2-a59c-0baa7e670d6e")
+			(uuid "7d702ea4-1987-4b46-ac7f-129fcc778493")
 		)
 		(pin "8"
-			(uuid "08b76fc2-c880-4659-b4af-2d45525cccc9")
+			(uuid "903b75e2-9539-41ee-85d6-3f9581a3d8c3")
 		)
 		(pin "12"
 			(uuid "b5e05c37-837f-482a-a1fe-10f1744625a3")
@@ -9290,6 +10380,26 @@
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(reference "U2")
+					(unit 3)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "U10")
+					(unit 3)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "U12")
+					(unit 3)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "U6")
+					(unit 3)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "U4")
+					(unit 3)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "U8")
 					(unit 3)
 				)
 			)
@@ -9383,31 +10493,31 @@
 			)
 		)
 		(pin "2"
-			(uuid "e78e1210-7db4-474b-86e4-1eae6ed40373")
+			(uuid "b66ea681-a7f7-497f-bbf3-3c975fe81191")
 		)
 		(pin "4"
-			(uuid "f49b7508-9311-4315-8e15-d398855f23b9")
+			(uuid "62214a22-8b82-4028-9f55-23519a223e26")
 		)
 		(pin "9"
-			(uuid "fdd65133-2e3b-4d06-b2cf-5b4a1bc16d44")
+			(uuid "52f5dfed-c9d8-4f26-baf0-b2adb43d7f61")
 		)
 		(pin "6"
-			(uuid "7c69692c-b62f-4030-a9c7-58d2de4f5a06")
+			(uuid "a6b92657-609f-4c05-a8f3-9fe1a704f193")
 		)
 		(pin "5"
-			(uuid "5dbee986-8393-4c65-9ab4-eeef990ced29")
+			(uuid "8c1596fd-4f6e-4a7d-836e-68043b556620")
 		)
 		(pin "3"
-			(uuid "63931ce9-aa2e-42da-9323-d373184ff577")
+			(uuid "849c8dfd-cd41-4034-ae5c-917a2d36b61a")
 		)
 		(pin "8"
-			(uuid "3a145577-72bf-4ac4-84fb-c9050351bceb")
+			(uuid "d865bd58-a608-4195-9724-a3b998111966")
 		)
 		(pin "7"
-			(uuid "a6f8118b-719a-4d4c-811a-7cba583c721f")
+			(uuid "e10f00eb-4d24-4088-a604-192efba0e9b2")
 		)
 		(pin "1"
-			(uuid "43f87f9a-66b9-4a77-ad4f-c4d95e9b1a47")
+			(uuid "09659da3-5237-4586-9ddb-f0bf374b6f11")
 		)
 		(instances
 			(project "huebris"
@@ -9415,12 +10525,32 @@
 					(reference "U1")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "U11")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "U13")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "U7")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "U5")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "U9")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 109.22 107.95 180)
+		(at 95.25 107.95 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9431,7 +10561,7 @@
 		(fields_autoplaced yes)
 		(uuid "efd886c5-4a5f-4107-be16-02679caff4ae")
 		(property "Reference" "R26"
-			(at 111.76 106.6799 0)
+			(at 97.79 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9442,7 +10572,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 111.76 109.2199 0)
+			(at 97.79 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9453,7 +10583,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 110.998 107.95 90)
+			(at 97.028 107.95 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9464,7 +10594,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 107.95 0)
+			(at 95.25 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9475,7 +10605,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 109.22 107.95 0)
+			(at 95.25 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9486,15 +10616,35 @@
 			)
 		)
 		(pin "1"
-			(uuid "70a06c2d-7d02-4130-92ae-9bf8e1cf353a")
+			(uuid "cc8bfca5-ddc5-451e-a361-c7a7a9f2f480")
 		)
 		(pin "2"
-			(uuid "ccb83f25-516f-45e4-90a3-75f1bbb32ab9")
+			(uuid "16a2a6ad-e08e-4c8a-b011-463358dfcae1")
 		)
 		(instances
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(reference "R26")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "R148")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "R169")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "R90")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "R53")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "R127")
 					(unit 1)
 				)
 			)
@@ -9590,13 +10740,13 @@
 			)
 		)
 		(pin "2"
-			(uuid "24a6593d-a1a3-44ef-b456-7e087b7588bd")
+			(uuid "eb456050-9d93-44b4-8481-aa73e0bd1801")
 		)
 		(pin "3"
-			(uuid "0811972b-ddc1-48ab-9238-2623e287bfe1")
+			(uuid "05b07baa-7c85-4f16-a907-dc2c18e6fa6c")
 		)
 		(pin "1"
-			(uuid "8340c868-c108-4e52-b36d-cc798b76e2ef")
+			(uuid "d8a65246-d265-4657-94a3-4dcbb19f9bf1")
 		)
 		(instances
 			(project "huebris"
@@ -9604,12 +10754,32 @@
 					(reference "Q7")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "Q39")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "Q47")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "Q23")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "Q15")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "Q31")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 82.55 48.26 180)
+		(at 68.58 48.26 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9619,7 +10789,7 @@
 		(dnp no)
 		(uuid "f71b1ec1-7e23-45eb-84e3-bc9a30c6af83")
 		(property "Reference" "R30"
-			(at 77.216 46.99 0)
+			(at 63.246 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9630,7 +10800,7 @@
 			)
 		)
 		(property "Value" "68k"
-			(at 77.216 49.53 0)
+			(at 63.246 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9641,7 +10811,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 84.328 48.26 90)
+			(at 70.358 48.26 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9652,7 +10822,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 48.26 0)
+			(at 68.58 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9663,7 +10833,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 82.55 48.26 0)
+			(at 68.58 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9674,10 +10844,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "e2f0d19a-9952-4243-9614-14ae2c7f0923")
+			(uuid "4d8c289e-1931-4712-abf5-8a5c27011ab9")
 		)
 		(pin "2"
-			(uuid "5d06a4fc-cb7a-4a30-989e-a5b7e2b37e90")
+			(uuid "06abb437-01cc-4acc-b7df-f86e960ff66b")
 		)
 		(instances
 			(project "huebris"
@@ -9685,12 +10855,32 @@
 					(reference "R30")
 					(unit 1)
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "R138")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "R159")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "R80")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "R43")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "R117")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 77.47 140.97 90)
+		(at 63.5 140.97 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9700,7 +10890,7 @@
 		(dnp no)
 		(uuid "fb27cb22-7098-4e8d-944a-51c2006b0164")
 		(property "Reference" "R27"
-			(at 78.74 135.636 0)
+			(at 64.77 135.636 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9711,7 +10901,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 76.2 135.636 0)
+			(at 62.23 135.636 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9722,7 +10912,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 77.47 142.748 90)
+			(at 63.5 142.748 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9733,7 +10923,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 140.97 0)
+			(at 63.5 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9744,7 +10934,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 77.47 140.97 0)
+			(at 63.5 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9755,15 +10945,35 @@
 			)
 		)
 		(pin "1"
-			(uuid "52b1deee-2fd2-44e5-8f46-e8b6e8b668c6")
+			(uuid "c52276b9-ec43-44aa-a817-39f4aae304a6")
 		)
 		(pin "2"
-			(uuid "c33f49ec-fd31-40fd-a068-51a1707a4c47")
+			(uuid "3d27fe17-6b69-4f86-ac66-5d06be90e90b")
 		)
 		(instances
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(reference "R27")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "R137")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "R158")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "R79")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "R42")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "R116")
 					(unit 1)
 				)
 			)
@@ -9836,12 +11046,32 @@
 			)
 		)
 		(pin "1"
-			(uuid "2f95feff-8712-49df-a45b-99533c3d7404")
+			(uuid "a6e69b0b-66f9-40e4-a88d-c00aef620012")
 		)
 		(instances
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(reference "#PWR09")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "#PWR052")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "#PWR063")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "#PWR030")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "#PWR019")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -9916,12 +11146,32 @@
 			)
 		)
 		(pin "1"
-			(uuid "436b8811-441e-4aa4-b335-d6ee93779a3b")
+			(uuid "9520a7aa-6012-459b-8cf8-c002b8a52d2d")
 		)
 		(instances
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(reference "TP3")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(reference "TP34")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(reference "TP42")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(reference "TP18")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(reference "TP10")
+					(unit 1)
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(reference "TP26")
 					(unit 1)
 				)
 			)
@@ -9968,7 +11218,7 @@
 		)
 		(pin "I" input
 			(at 210.82 99.06 180)
-			(uuid "a8ab2904-edd2-47ed-9fcc-78826ee9eafe")
+			(uuid "7f138ec0-74c6-4d08-ab5a-b31a19c7010f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9978,7 +11228,7 @@
 		)
 		(pin "O" output
 			(at 223.52 99.06 0)
-			(uuid "c6d98919-abd6-4611-b518-30453cc22ba6")
+			(uuid "b7c8582c-ef0f-459e-92e0-574ac6ccfb20")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9990,6 +11240,21 @@
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(page "6")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(page "13")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(page "22")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(page "31")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(page "40")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(page "49")
 				)
 			)
 		)
@@ -10035,7 +11300,7 @@
 		)
 		(pin "I" input
 			(at 184.15 46.99 180)
-			(uuid "2c91ca1e-7cb0-48d7-bd85-4466942a4c19")
+			(uuid "7d8d74d5-e6fa-4480-b06a-fa1c84c50db9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10045,7 +11310,7 @@
 		)
 		(pin "O" output
 			(at 196.85 46.99 0)
-			(uuid "30b97810-44d2-4f56-9316-136414f5c20f")
+			(uuid "4a67d328-6609-417a-9fd8-756754b3219f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10057,6 +11322,21 @@
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(page "8")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(page "17")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(page "26")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(page "35")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(page "44")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(page "53")
 				)
 			)
 		)
@@ -10102,7 +11382,7 @@
 		)
 		(pin "I" input
 			(at 210.82 80.01 180)
-			(uuid "e50e20c0-fd68-4e57-a4d3-1df3c469bc8c")
+			(uuid "fd17891b-fdae-4c14-bfaf-191e147c842e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10112,7 +11392,7 @@
 		)
 		(pin "O" output
 			(at 223.52 80.01 0)
-			(uuid "f4836aab-d30f-49e3-aa02-aa4caea5f929")
+			(uuid "c6d1c0b6-ca8a-473d-baad-e06a1bd19bac")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10124,6 +11404,21 @@
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(page "4")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(page "15")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(page "24")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(page "33")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(page "42")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(page "51")
 				)
 			)
 		)
@@ -10169,7 +11464,7 @@
 		)
 		(pin "I" input
 			(at 210.82 90.17 180)
-			(uuid "c167b1e5-d219-41e8-a1e7-5f46a171ef9e")
+			(uuid "7227c89f-6807-49b1-8732-bf63df116427")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10179,7 +11474,7 @@
 		)
 		(pin "O" output
 			(at 223.52 90.17 0)
-			(uuid "30299a9d-da47-4007-acd6-4e8b917ba87f")
+			(uuid "84ae7645-9f07-409f-9e03-3e3ab3210f8b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10191,6 +11486,21 @@
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(page "5")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(page "14")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(page "23")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(page "32")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(page "41")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(page "50")
 				)
 			)
 		)
@@ -10236,7 +11546,7 @@
 		)
 		(pin "I" input
 			(at 184.15 39.37 180)
-			(uuid "94dc08b7-5ca9-4a10-af9c-ffde40ac0b55")
+			(uuid "2d62b14b-c675-495a-9f8f-165fbd1023c3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10246,7 +11556,7 @@
 		)
 		(pin "O" output
 			(at 196.85 39.37 0)
-			(uuid "03605001-3f98-4f8c-8d1a-dfcb96e0ed20")
+			(uuid "a19062ad-85e8-46ea-9665-ffa9801200b7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10258,6 +11568,21 @@
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(page "7")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(page "18")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(page "27")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(page "36")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(page "45")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(page "54")
 				)
 			)
 		)
@@ -10303,7 +11628,7 @@
 		)
 		(pin "I" input
 			(at 184.15 62.23 180)
-			(uuid "bbe6c3c2-4e49-4754-b3c4-254e2c7ae7f3")
+			(uuid "2d83b40e-1d69-425b-a961-ff582ab67b92")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10313,7 +11638,7 @@
 		)
 		(pin "O" output
 			(at 196.85 62.23 0)
-			(uuid "df5f2f9d-6de4-47bd-bdb4-0fbea516e36f")
+			(uuid "36b9fb53-398d-41ad-9765-da4bd530b4e9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10326,11 +11651,26 @@
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(page "10")
 				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(page "19")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(page "28")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(page "37")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(page "46")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(page "55")
+				)
 			)
 		)
 	)
 	(sheet
-		(at 210.82 64.77)
+		(at 210.82 67.31)
 		(size 12.7 5.08)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10346,7 +11686,7 @@
 		)
 		(uuid "ebda8d37-c849-46f2-bad1-5b37d6d86210")
 		(property "Sheetname" "Rsense"
-			(at 210.82 64.0584 0)
+			(at 210.82 66.5984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10357,7 +11697,7 @@
 			)
 		)
 		(property "Sheetfile" "Isensenetwork.kicad_sch"
-			(at 210.82 70.4346 0)
+			(at 210.82 72.9746 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10369,8 +11709,8 @@
 			)
 		)
 		(pin "I" input
-			(at 210.82 67.31 180)
-			(uuid "efc6180f-5a7a-4b3a-9c04-b99efc3ac562")
+			(at 210.82 69.85 180)
+			(uuid "4875f3d9-c673-4c11-b7f7-3687b1b023d2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10379,8 +11719,8 @@
 			)
 		)
 		(pin "O" output
-			(at 223.52 67.31 0)
-			(uuid "2bc235dd-f6cb-4c0b-9a43-1242d654b331")
+			(at 223.52 69.85 0)
+			(uuid "070b7253-1849-41a0-921b-7c273adaa552")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10392,6 +11732,21 @@
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(page "3")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(page "12")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(page "21")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(page "30")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(page "39")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(page "48")
 				)
 			)
 		)
@@ -10437,7 +11792,7 @@
 		)
 		(pin "I" input
 			(at 184.15 54.61 180)
-			(uuid "a71d119e-2dcf-4a19-9e57-04b2eba251d5")
+			(uuid "3099db33-41f7-4524-adbd-51bc9e9c958e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10447,7 +11802,7 @@
 		)
 		(pin "O" output
 			(at 196.85 54.61 0)
-			(uuid "5aab4547-40cd-44e0-ba4e-996d2853d817")
+			(uuid "a80b4271-f6a3-4ad5-aaf5-8cab45400cdc")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10459,6 +11814,21 @@
 			(project "huebris"
 				(path "/06945b66-fe40-4586-b150-759b638a8774/3e83ecbc-9ae3-4412-8ab0-3916e480231d"
 					(page "9")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/9fb786e5-c9ef-4b95-98ab-af567e5bda20"
+					(page "16")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/6ec05f5c-2671-47b5-a5e2-0d91f95db230"
+					(page "25")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/fdf52a42-0e18-4366-b9fa-af78b9f4cee1"
+					(page "34")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/4d64949b-0a4f-45d6-9cc3-2a7735385226"
+					(page "43")
+				)
+				(path "/06945b66-fe40-4586-b150-759b638a8774/649be17b-b4a0-484c-8f0b-7daadac01b68"
+					(page "52")
 				)
 			)
 		)
